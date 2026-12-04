@@ -25,7 +25,7 @@ Tujuan Proyek:
 Lingkup Diagnosis:
 - 4 Kategori: Driver & Software (`driver_software`), Suhu Berlebih (`overheating`),
   Storage/Disk (`storage_disk`), dan Memory/RAM (`ram_memory`).
-- 6 Uji diagnostik terstruktur dengan pemetaan bukti deterministik.
+- 7 Uji diagnostik terstruktur dengan pemetaan bukti deterministik.
 - Tidak ada tindakan otomatis atau eksekusi perintah berbahaya di sistem operasi.
 
 ====================================================================

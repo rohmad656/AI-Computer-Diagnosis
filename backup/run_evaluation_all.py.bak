@@ -1,0 +1,85 @@
+"""Run evaluation on combined baseline (20) + extended (180) dataset.
+
+The script reuses the existing `run_evaluation.py` core functions but builds a unified
+list of cases that follows the baseline schema:
+
+    {
+        "case_id": "...",
+        "category": "driver_software" | "overheating" | "storage_disk" | "ram_memory",
+        "name": "...",
+        "initial_symptoms": [...],
+        "simulated_results": {...},
+        "expected_supporting_evidence": [...],
+        "expected_contradicting_evidence": [...],
+        "expected_diagnosis": "..." or null,
+        "expected_status": "conclusive" | "inconclusive",
+    }
+
+Baseline dataset already follows this schema (`evaluation/evaluation_dataset.json`).
+Extended dataset (`data/extended_dataset.json`) uses a slightly different naming; this
+wrapper normalises it before delegating to the original `run_evaluation.py` logic.
+"""
+
+from __future__ import annotations
+
+import json
+from pathlib import Path
+
+# Import the original runner as a module (functions are defined at top level).
+import importlib.util
+
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+BASELINE_PATH = PROJECT_ROOT / "evaluation" / "evaluation_dataset.json"
+EXTENDED_PATH = PROJECT_ROOT / "data" / "extended_dataset.json"
+
+# Load the original runner module dynamically so we can call its `main`-logic.
+RUN_EVAL_PATH = PROJECT_ROOT / "evaluation" / "run_evaluation.py"
+spec = importlib.util.spec_from_file_location("run_evaluation", RUN_EVAL_PATH)
+run_eval = importlib.util.module_from_spec(spec)  # type: ignore[var-annotated]
+spec.loader.exec_module(run_eval)  # type: ignore[assignment]
+
+
+def _load_baseline() -> list[dict]:
+    with BASELINE_PATH.open(encoding="utf-8") as f:
+        data = json.load(f)
+    return data["test_cases"]
+
+
+def _load_extended() -> list[dict]:
+    with EXTENDED_PATH.open(encoding="utf-8") as f:
+        data = json.load(f)
+    cases = []
+    for c in data.get("cases", []):
+        # Normalise to baseline schema
+        case = {
+            "case_id": c["id"],
+            "category": c["primary_category"],
+            "name": c.get("name", f"Extended case {c['id']}"),
+            "initial_symptoms": c["initial_symptoms"],
+            "simulated_results": c["simulated_test_results"],
+            "expected_supporting_evidence": c["expected_supporting_evidence"],
+            "expected_contradicting_evidence": c["expected_contradicting_evidence"],
+            "expected_diagnosis": c["expected_diagnosis"],
+            "expected_status": c["expected_status"],
+        }
+        cases.append(case)
+    return cases
+
+
+def main() -> None:
+    baseline_cases = _load_baseline()
+    extended_cases = _load_extended()
+    combined = baseline_cases + extended_cases
+    print(f"Running combined evaluation: {len(baseline_cases)} baseline + {len(extended_cases)} extended = {len(combined)} cases")
+    # Monkey‑patch the dataset loading function used inside run_evaluation.
+    # The original `load_evaluation_dataset` reads from a file; we replace it with a lambda returning our combined data.
+    def fake_load_dataset(*_args, **_kwargs):  # pragma: no cover – simple stub
+        return {"test_cases": combined}
+
+    run_eval.load_evaluation_dataset = fake_load_dataset  # type: ignore[attr-defined]
+    # Now invoke the original main logic (it will use the patched loader).
+    run_eval.main()
+
+
+if __name__ == "__main__":
+    main()
