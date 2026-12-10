@@ -26,6 +26,20 @@ from core.diagnosis import (
 )
 from core.exceptions import DiagnosisError, KnowledgeBaseError
 from core.knowledge_base import load_diagnostic_tests, load_symptoms
+from core.research_guidance import build_offline_guidance
+from core.research_local import assess_local_knowledge
+from core.research_engine import (
+    GuidanceEngine,
+    create_guidance_engine,
+)
+from core.research_official_docs import create_official_docs_provider, _validate_url
+from core.knowledge_proposals import (
+    KnowledgeProposal,
+    KnowledgeProposalQueue,
+    ProposalStorageError,
+    create_proposal_from_guidance,
+    get_proposal_queue,
+)
 from core.symptom_matcher import (
     create_user_defined_symptom,
     suggest_symptoms_from_text,
@@ -37,6 +51,10 @@ APP_DESCRIPTION = (
     "Sistem pakar diagnostik berbasis Classical Artificial Intelligence dengan algoritma "
     "Uniform Cost Search (UCS) untuk mengidentifikasi akar permasalahan sistem Windows secara efisien."
 )
+
+# Feature flag default aman: integrasi local assessment/offline guidance belum
+# mengubah perilaku aplikasi sampai diaktifkan secara eksplisit.
+ENABLE_RESEARCH_GUIDANCE: bool = False
 
 OUTCOME_LABELS = {
     "normal": "Normal (Suhu Stabil)",
@@ -1696,7 +1714,7 @@ def badge(text: str, tone: str = "slate") -> str:
 
 def render_badges(items: list[tuple[str, str]]) -> None:
     """Menampilkan kumpulan badge dalam satu baris fleksibel."""
-    content = "".join(badge(text, tone) for text, tone in items)
+    content = " ".join(badge(text, tone) for text, tone in items)
     st.markdown(f'<div style="margin: 0.25rem 0;">{content}</div>', unsafe_allow_html=True)
 
 
@@ -1747,6 +1765,10 @@ DIAGNOSIS_STATE_DEFAULTS: dict[str, Any] = {
     "analysis_signature": None,
     "confirmed_analysis_signature": None,
     "custom_symptoms": {},
+    "research_assessment": None,
+    "research_guidance": None,
+    "research_status": None,
+    "research_citations": None,
     "confirm_reset": False,
 }
 
@@ -1759,6 +1781,7 @@ DIAGNOSIS_WIDGET_KEYS: tuple[str, ...] = (
     "symptom_selector",
     "free_text_input",
     "bsod_input",
+    "free_text_candidate_selection",
 )
 
 # Prefiks key widget dinamis untuk pemilihan kategori gejala khusus.
@@ -2493,12 +2516,487 @@ def render_contextual_feedback(
     )
 
 
+def merge_symptom_ids(existing: list[str], additions: list[str]) -> list[str]:
+    """Gabungkan ID gejala tanpa duplikasi, urutan lama dipertahankan."""
+    merged = list(existing)
+    for symptom_id in additions:
+        if symptom_id not in merged:
+            merged.append(symptom_id)
+    return merged
+
+
+def render_research_guidance(
+    assessment: dict[str, Any] | None,
+    guidance: dict[str, Any] | None,
+    citations: list[dict[str, Any]] | None = None,
+) -> None:
+    """Tampilkan status cakupan lokal, fallback aman, dan citation, terpisah dari UCS."""
+    if not assessment:
+        return
+
+    status = assessment.get("knowledge_status", "unknown")
+    if status == "known":
+        render_badges([("Dikenal di Knowledge Base", "green")])
+    elif status == "partial":
+        render_badges([("Dikenal Sebagian", "amber")])
+    else:
+        render_badges([("Belum Dikenal", "slate")])
+
+    st.caption(assessment.get("explanation", ""))
+    if not guidance:
+        return
+
+    st.markdown("#### Panduan Pemeriksaan Awal (Fallback Lokal)")
+    render_badges([("Bukan Diagnosis", "slate"), ("Tidak Dipakai UCS", "slate")])
+    st.write(guidance.get("summary", ""))
+
+    possible_causes = guidance.get("possible_causes") or []
+    if possible_causes:
+        st.markdown("**Kemungkinan penyebab:**")
+        st.markdown("\n".join(f"- {item}" for item in possible_causes))
+
+    checks = guidance.get("checks") or []
+    if checks:
+        st.markdown("**Langkah pemeriksaan sederhana:**")
+        st.markdown("\n".join(f"- {item}" for item in checks))
+
+    solutions = guidance.get("solutions") or []
+    if solutions:
+        st.markdown("**Hal yang dapat dicoba:**")
+        st.markdown("\n".join(f"- {item}" for item in solutions))
+
+    cost = guidance.get("cost_estimate") or {}
+    if cost:
+        st.markdown("**Estimasi biaya perbaikan:**")
+        cost_label = cost.get("label", "Belum dapat diestimasikan")
+        cost_reason = cost.get("reason", "")
+        st.info((cost_label + (". " + cost_reason if cost_reason else "")).strip())
+        breakdown = cost.get("breakdown") or {}
+        breakdown_labels = {
+            "inspection": "Pemeriksaan",
+            "replacement": "Penggantian komponen",
+            "repair": "Perbaikan",
+        }
+        if breakdown:
+            st.markdown("\n".join(
+                f"- {breakdown_labels.get(key, key)}: {value}"
+                for key, value in breakdown.items()
+            ))
+        depends_on = cost.get("depends_on") or []
+        if depends_on:
+            st.markdown(
+                "Biaya bergantung pada komponen yang benar-benar rusak: "
+                + ", ".join(depends_on) + "."
+            )
+        if cost.get("note"):
+            st.caption(cost["note"])
+
+    warnings = guidance.get("safety_warnings") or []
+    if warnings:
+        st.warning("Peringatan keselamatan:\n" + "\n".join(f"- {item}" for item in warnings))
+
+    questions = guidance.get("clarifying_questions") or []
+    if questions:
+        st.markdown("**Pertanyaan klarifikasi:**")
+        st.markdown("\n".join(f"- {item}" for item in questions))
+
+    confidence = guidance.get("confidence", "low")
+    limitations = guidance.get("limitations") or []
+    st.caption(
+        f"Tingkat kepastian: {confidence}. "
+        + " ".join(limitations)
+    )
+    st.caption(guidance.get("status_note", ""))
+    st.caption("Sumber: tidak ada (fallback lokal; bukan riset eksternal).")
+
+    # Render citations jika ada
+    if citations:
+        render_citations(citations)
+
+
+def render_citations(citations: list[dict[str, Any]]) -> None:
+    """Tampilkan daftar referensi dokumentasi resmi dengan validasi URL."""
+    if not citations:
+        return
+
+    st.markdown("#### Dokumentasi Resmi (Referensi)")
+    render_badges([("Referensi Eksternal", "blue"), ("Bukan Diagnosis", "slate")])
+    st.caption("Referensi berikut berasal dari pencarian dokumen resmi. Informasi ini bukan diagnosis dan tidak digunakan oleh UCS.")
+
+    for i, citation in enumerate(citations, 1):
+        title = citation.get("title", "Tanpa Judul")
+        source_name = citation.get("source_name", "Sumber Tidak Diketahui")
+        source_domain = citation.get("source_domain", "")
+        url = citation.get("url", "")
+        snippet = citation.get("snippet", "")
+        confidence = citation.get("confidence", "low")
+
+        # Validasi URL sebelum membuat link
+        url_valid = False
+        if url:
+            valid, _ = _validate_url(url)
+            url_valid = valid
+
+        with st.container():
+            st.markdown(f"**{i}. {title}**")
+            source_label = source_name
+            if source_domain:
+                source_label += f" ({source_domain})"
+            st.caption(f"Sumber: {source_label} | Tingkat kepastian: {confidence}")
+            if snippet:
+                st.caption(f"Ringkasan: {snippet}")
+            if url_valid and url:
+                st.markdown(f"[Buka Dokumentasi]({url})")
+            elif url:
+                st.caption(f"Link tidak tersedia (URL tidak valid): {url}")
+            st.divider()
+
+
+PROPOSAL_STATUS_LABELS: dict[str, str] = {
+    "pending": "Pending",
+    "approved": "Approved",
+    "needs_revision": "Needs Revision",
+    "rejected": "Rejected",
+}
+
+PROPOSAL_FILTER_OPTIONS: tuple[str, ...] = (
+    "Semua",
+    "pending",
+    "approved",
+    "needs_revision",
+    "rejected",
+)
+
+SAVED_PROPOSAL_SIGNATURES_KEY: str = "saved_proposal_signatures"
+
+
+def _proposal_signature(proposal: KnowledgeProposal) -> str:
+    """Tanda tangan isi proposal untuk mencegah duplikasi akibat rerun."""
+    return "|".join(
+        [
+            proposal.title or "",
+            proposal.description or "",
+            ",".join(proposal.symptoms or []),
+            proposal.category or "",
+        ]
+    )
+
+
+def build_guidance_payload_from_session() -> dict[str, Any] | None:
+    """Susun payload GuidanceResult dari session state (atau None jika belum ada)."""
+    assessment = st.session_state.get("research_assessment")
+    guidance = st.session_state.get("research_guidance")
+    # Proposal hanya relevan untuk masalah partial/unknown yang punya panduan
+    # fallback; masalah yang sudah dikenal tidak memerlukan usulan baru.
+    if not assessment or not guidance:
+        return None
+    return {
+        "local_assessment": assessment,
+        "offline_guidance": guidance,
+        "knowledge_status": st.session_state.get("research_status", "unknown"),
+        "citations": st.session_state.get("research_citations") or [],
+    }
+
+
+def save_guidance_as_proposal(
+    guidance_payload: dict[str, Any] | None,
+    queue: KnowledgeProposalQueue,
+    saved_signatures: set[str],
+) -> tuple[bool, str]:
+    """Simpan hasil panduan sebagai proposal hanya atas tindakan eksplisit.
+
+    Fungsi murni (tanpa efek samping UI) agar mudah diuji. Mengembalikan
+    ``(berhasil, pesan)`` dan menolak duplikasi isi proposal.
+    """
+    if not guidance_payload:
+        return False, "Tidak ada hasil panduan untuk disimpan."
+
+    try:
+        proposal = create_proposal_from_guidance(guidance_payload)
+    except Exception as exc:  # payload tidak valid tidak boleh membuat aplikasi crash
+        return False, f"Gagal menyiapkan proposal: {exc}"
+
+    if not (proposal.title or "").strip() or not (proposal.description or "").strip():
+        return False, "Data panduan tidak lengkap (judul atau deskripsi kosong)."
+
+    signature = _proposal_signature(proposal)
+    if signature in saved_signatures:
+        return False, "Proposal yang sama sudah disimpan untuk sesi ini."
+
+    try:
+        queue.add(proposal)
+    except ProposalStorageError as exc:
+        return False, f"Penyimpanan proposal bermasalah: {exc}"
+    except ValueError as exc:
+        return False, f"Proposal tidak dapat disimpan: {exc}"
+    except OSError as exc:
+        return False, f"Gagal menyimpan proposal ke disk: {exc}"
+
+    saved_signatures.add(signature)
+    return True, "Proposal berhasil disimpan ke antrian review."
+
+
+def render_save_proposal_button(queue: KnowledgeProposalQueue | None = None) -> None:
+    """Tombol eksplisit untuk menyimpan GuidanceResult sebagai proposal.
+
+    Hanya tampil ketika GuidanceResult benar-benar tersedia di session state,
+    sehingga tidak pernah menyimpan otomatis saat rerun Streamlit.
+    """
+    payload = build_guidance_payload_from_session()
+    if payload is None:
+        return
+    if queue is None:
+        queue = get_proposal_queue()
+
+    st.markdown("**Penyimpanan Usulan Pengetahuan**")
+    st.caption(
+        "Simpan panduan di atas sebagai proposal untuk ditinjau manusia. "
+        "Proposal terpisah dari Knowledge Base dan tidak memengaruhi diagnosis UCS."
+    )
+    if not queue.is_writable:
+        st.error(
+            f"Penyimpanan proposal bermasalah: {queue.storage_error}. "
+            "Penyimpanan dinonaktifkan agar data lama tidak hilang."
+        )
+        return
+
+    if st.button(
+        "Simpan sebagai Proposal Pengetahuan",
+        key="btn_save_proposal",
+        type="secondary",
+        use_container_width=True,
+    ):
+        saved = st.session_state.get(SAVED_PROPOSAL_SIGNATURES_KEY)
+        if not isinstance(saved, set):
+            saved = set(saved or [])
+            st.session_state[SAVED_PROPOSAL_SIGNATURES_KEY] = saved
+        ok, message = save_guidance_as_proposal(payload, queue, saved)
+        if ok:
+            st.success(message)
+        else:
+            st.warning(message)
+
+
+def _render_proposal_detail(proposal: KnowledgeProposal) -> None:
+    """Tampilkan detail lengkap satu proposal."""
+    with st.container(border=True):
+        st.markdown(f"#### {proposal.title or '(Tanpa Judul)'}")
+        status_label = PROPOSAL_STATUS_LABELS.get(proposal.status, proposal.status)
+        badge_tone = "blue" if proposal.status == "approved" else ("slate" if proposal.status == "rejected" else "amber")
+        render_badges([(status_label, badge_tone)])
+        st.caption(f"ID: {proposal.proposal_id} . Sumber: {proposal.source_type}")
+        st.markdown("**Deskripsi**")
+        st.write(proposal.description or "(kosong)")
+        if proposal.category:
+            st.markdown(f"**Kategori:** {proposal.category}")
+        if proposal.symptoms:
+            st.markdown("**Gejala terkait:** " + ", ".join(proposal.symptoms))
+        if proposal.suggested_checks:
+            st.markdown("**Pemeriksaan yang disarankan:**")
+            st.markdown("\n".join(f"- {item}" for item in proposal.suggested_checks))
+        if proposal.suggested_solutions:
+            st.markdown("**Solusi yang disarankan:**")
+            st.markdown("\n".join(f"- {item}" for item in proposal.suggested_solutions))
+        if proposal.citations:
+            st.markdown("**Citations:**")
+            for citation in proposal.citations:
+                title = citation.get("title", "Tanpa Judul")
+                source_name = citation.get("source_name", "")
+                url = citation.get("url", "")
+                source_label = f" - {source_name}" if source_name else ""
+                url_valid = False
+                if url:
+                    valid, _ = _validate_url(url)
+                    url_valid = valid
+                if url_valid:
+                    st.markdown(f"- [{title}]({url}){source_label}")
+                else:
+                    st.markdown(f"- {title}{source_label}")
+        st.markdown(f"**Dibuat:** {proposal.created_at}")
+        st.markdown(f"**Diperbarui:** {proposal.updated_at}")
+        st.markdown(f"**Catatan review:** {proposal.review_note or '(belum ada)'}")
+
+
+def _apply_proposal_review(
+    queue: KnowledgeProposalQueue,
+    proposal_id: str,
+    status: str,
+    review_note: str,
+) -> tuple[bool, str]:
+    """Terapkan tindakan review (approve/revision/reject) beserta catatan."""
+    if not queue.is_writable:
+        return False, f"Review tidak dapat disimpan: {queue.storage_error}"
+    try:
+        updated = queue.update_status(proposal_id, status, review_note or "")
+    except ProposalStorageError as exc:
+        return False, f"Review gagal disimpan: {exc}"
+    except ValueError as exc:
+        return False, f"Status tidak valid: {exc}"
+    except OSError as exc:
+        return False, f"Gagal menyimpan perubahan ke disk: {exc}"
+    if updated is None:
+        return False, "Proposal tidak ditemukan."
+    return True, f"Proposal berhasil diubah menjadi '{PROPOSAL_STATUS_LABELS.get(status, status)}'."
+
+
+def render_proposal_queue_section(queue: KnowledgeProposalQueue | None = None) -> None:
+    """Bagian UI Knowledge Proposal Queue: statistik, daftar, detail, review."""
+    if queue is None:
+        queue = get_proposal_queue()
+
+    with st.expander("Knowledge Proposal Queue - Tinjauan Usulan Pengetahuan", expanded=False):
+        st.markdown("#### Antrian Usulan Pengetahuan")
+        st.caption(
+            "Usulan pengetahuan dari panduan lokal/riset. Terpisah dari Knowledge Base "
+            "dan tidak memengaruhi Uniform Cost Search (UCS)."
+        )
+        if not queue.is_writable:
+            st.error(
+                f"Penyimpanan proposal bermasalah: {queue.storage_error}. "
+                "Operasi simpan dan review dinonaktifkan agar data lama tidak hilang."
+            )
+
+        stats = queue.get_stats()
+        metric_cols = st.columns(5)
+        metric_cols[0].metric("Total", stats.get("total", 0))
+        metric_cols[1].metric("Pending", stats.get("pending", 0))
+        metric_cols[2].metric("Approved", stats.get("approved", 0))
+        metric_cols[3].metric("Needs Revision", stats.get("needs_revision", 0))
+        metric_cols[4].metric("Rejected", stats.get("rejected", 0))
+        st.write("")
+
+        all_proposals = queue.get_all()
+        if not all_proposals:
+            st.info(
+                "Belum ada proposal tersimpan. Hasil panduan dapat disimpan menjadi "
+                "proposal untuk ditinjau."
+            )
+            return
+
+        status_filter = st.selectbox(
+            "Filter Status",
+            options=list(PROPOSAL_FILTER_OPTIONS),
+            format_func=lambda value: (
+                "Semua Proposal"
+                if value == "Semua"
+                else PROPOSAL_STATUS_LABELS.get(value, value)
+            ),
+            key="proposal_filter_status",
+        )
+        filtered = (
+            all_proposals
+            if status_filter == "Semua"
+            else [p for p in all_proposals if p.status == status_filter]
+        )
+
+        if not filtered:
+            st.info(
+                f"Tidak ada proposal dengan status "
+                f"'{PROPOSAL_STATUS_LABELS.get(status_filter, status_filter)}'."
+            )
+            return
+
+        def _md_cell(value: Any) -> str:
+            return str(value).replace("|", "\\|")
+
+        table_lines = [
+            "| Judul | Kategori | Status | Dibuat | Sumber |",
+            "| --- | --- | --- | --- | --- |",
+        ]
+        for p in filtered:
+            table_lines.append(
+                "| "
+                + " | ".join(
+                    [
+                        _md_cell(p.title),
+                        _md_cell(p.category or "-"),
+                        _md_cell(PROPOSAL_STATUS_LABELS.get(p.status, p.status)),
+                        _md_cell(p.created_at),
+                        _md_cell(p.source_type),
+                    ]
+                )
+                + " |"
+            )
+        st.markdown("\n".join(table_lines))
+        st.write("")
+
+        option_ids = [p.proposal_id for p in filtered]
+        option_labels = {
+            p.proposal_id: f"{p.title} - {PROPOSAL_STATUS_LABELS.get(p.status, p.status)}"
+            for p in filtered
+        }
+        selected_id = st.selectbox(
+            "Pilih Proposal untuk Ditinjau",
+            options=option_ids,
+            format_func=lambda pid: option_labels.get(pid, pid),
+            key="proposal_selected_id",
+        )
+
+        proposal = queue.get(selected_id)
+        if proposal is None:
+            st.error("Proposal tidak ditemukan (mungkin baru saja dihapus).")
+            return
+
+        _render_proposal_detail(proposal)
+        st.write("")
+
+        st.markdown("**Tindakan Review**")
+        review_note = st.text_area(
+            "Catatan Review (opsional)",
+            value=proposal.review_note,
+            key=f"proposal_review_note_{proposal.proposal_id}",
+            height=80,
+        )
+
+        action_status: str | None = None
+        act_cols = st.columns(3)
+        with act_cols[0]:
+            if st.button(
+                "Approve",
+                key=f"btn_proposal_approve_{proposal.proposal_id}",
+                type="primary",
+                use_container_width=True,
+                disabled=not queue.is_writable,
+            ):
+                action_status = "approved"
+        with act_cols[1]:
+            if st.button(
+                "Needs Revision",
+                key=f"btn_proposal_revision_{proposal.proposal_id}",
+                use_container_width=True,
+                disabled=not queue.is_writable,
+            ):
+                action_status = "needs_revision"
+        with act_cols[2]:
+            if st.button(
+                "Reject",
+                key=f"btn_proposal_reject_{proposal.proposal_id}",
+                use_container_width=True,
+                disabled=not queue.is_writable,
+            ):
+                action_status = "rejected"
+
+        if action_status is not None:
+            ok, message = _apply_proposal_review(
+                queue, proposal.proposal_id, action_status, review_note
+            )
+            if ok:
+                st.success(message)
+            else:
+                st.error(message)
+
+
 def render_free_text_panel(
     symptoms: dict[str, dict[str, Any]],
     categories: dict[str, dict[str, Any]],
     tests: dict[str, dict[str, Any]],
 ) -> None:
     """Panel deskripsi bebas dan perumusan gejala tambahan berbasis sesi."""
+    # Initialize variables early to avoid NameError
+    current_text = ""
+    current_code = ""
+    current_signature = ""
+
     with st.expander("Ceritakan Masalah Komputer Anda (Deskripsi Bebas & BSOD)", expanded=False):
         st.markdown(
             "Tuliskan keluhan atau gejala komputer Anda dalam bahasa sehari-hari "
@@ -2555,6 +3053,9 @@ def render_free_text_panel(
                 st.session_state.bsod_validation = val_res
                 st.session_state.analysis_signature = current_signature
                 st.session_state.confirmed_analysis_signature = None
+                st.session_state.free_text_candidate_selection = [
+                    sid for sid in analysis["suggested_symptom_ids"] if sid in symptoms
+                ]
 
         # Tampilkan Hasil Analisis & Konfirmasi Gejala
         analysis_result = st.session_state.get("text_analysis")
@@ -2625,10 +3126,24 @@ def render_free_text_panel(
 
         suggested_ids = analysis_result.get("suggested_symptom_ids", []) if analysis_result else []
         bsod_res = analysis_result.get("bsod_result") if analysis_result else None
+        match_status = analysis_result.get("match_status", "no_match") if analysis_result else "no_match"
+        negated_aliases = analysis_result.get("negated_aliases", []) if analysis_result else []
+
+        # Tampilkan status kecocokan teks
+        if negated_aliases:
+            st.caption("Kata kunci berikut berada dalam konteks negasi dan tidak dijadikan kandidat: " + ", ".join(negated_aliases))
+
+        if match_status == "partial_match":
+            render_badges([("Perlu Klarifikasi", "amber")])
+            st.caption("Kandidat belum cukup jelas. Pilih hanya gejala yang benar-benar sesuai.")
+        elif match_status == "match":
+            render_badges([("Dikenali pada Basis Pengetahuan", "green")])
+        elif match_status == "no_match" and not suggested_ids:
+            # Tidak ada kandidat; status no_match akan ditampilkan di blok fallback di bawah.
+            pass
 
         # 1. Gejala bawaan yang cocok langsung
         if suggested_ids:
-            render_badges([("Dikenali pada Basis Pengetahuan", "green")])
             st.markdown("**Gejala Bawaan yang Cocok:**")
             for sid in suggested_ids:
                 if sid in symptoms:
@@ -2638,10 +3153,37 @@ def render_free_text_panel(
                         f"({categories[primary]['name']})"
                     )
 
-            if st.button("Pilih Gejala Bawaan Ini", type="secondary", key="btn_use_builtin"):
-                valid_ids = [sid for sid in suggested_ids if sid in symptoms]
-                st.session_state.symptom_selector = valid_ids
-                st.rerun()
+            valid_ids = [sid for sid in suggested_ids if sid in symptoms]
+            selected_candidates = st.multiselect(
+                "Konfirmasi kandidat gejala yang sesuai:",
+                options=valid_ids,
+                default=valid_ids,
+                format_func=lambda sid: symptoms[sid]["name"],
+                key="free_text_candidate_selection",
+            )
+
+            c_confirm, c_reject = st.columns([1, 1])
+            with c_confirm:
+                if st.button(
+                    "Gunakan Kandidat Terpilih",
+                    type="secondary",
+                    key="btn_use_builtin",
+                    use_container_width=True,
+                ):
+                    current_sel = list(st.session_state.get("symptom_selector", []))
+                    st.session_state.symptom_selector = merge_symptom_ids(current_sel, selected_candidates)
+                    st.rerun()
+            with c_reject:
+                if st.button(
+                    "Tolak Kandidat",
+                    key="btn_reject_builtin",
+                    use_container_width=True,
+                ):
+                    st.session_state.pending_custom_symptom = None
+                    st.session_state.text_analysis = None
+                    st.session_state.bsod_validation = None
+                    st.session_state.analysis_signature = None
+                    st.rerun()
 
         if bsod_res and bsod_res.get("found"):
             st.caption(f"Petunjuk awal: {bsod_res.get('explanation', '')}")
@@ -2770,6 +3312,35 @@ def render_free_text_panel(
         elif analysis_result and not suggested_ids:
             render_badges([("Belum Ada Kandidat", "slate")])
             st.info(analysis_result.get("summary"))
+
+        if analysis_result:
+            # Panduan fallback lokal selalu ditampilkan agar deskripsi masalah menjadi
+            # masukan utama. External research tetap nonaktif (provider None) dan
+            # ENABLE_RESEARCH_GUIDANCE tetap False; panduan ini bukan diagnosis UCS.
+            guidance_engine = create_guidance_engine(
+                symptoms=symptoms,
+                categories=categories,
+                tests=tests,
+                external_provider=None,
+            )
+
+            guidance_result = guidance_engine.build_guidance(
+                text=current_text,
+                bsod_code=current_code,
+                enable_external_research=False,
+            )
+
+            st.session_state.research_assessment = guidance_result.local_assessment.as_dict()
+            st.session_state.research_guidance = guidance_result.offline_guidance.as_dict() if guidance_result.offline_guidance else None
+            st.session_state.research_citations = [c.as_dict() if hasattr(c, 'as_dict') else c for c in guidance_result.citations]
+            st.session_state.research_status = guidance_result.knowledge_status
+            st.divider()
+            render_research_guidance(
+                st.session_state.research_assessment,
+                st.session_state.research_guidance,
+                st.session_state.research_citations,
+            )
+            render_save_proposal_button()
 
 
 def get_next_recommended_test_filtered(
@@ -3044,6 +3615,9 @@ def main() -> None:
         has_active_session,
         animate_enter=show_new_session_feedback,
     )
+
+    st.write("")
+    render_proposal_queue_section()
 
     if state is None:
         render_intro()

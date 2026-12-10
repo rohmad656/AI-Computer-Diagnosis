@@ -1,0 +1,126 @@
+{
+  "19a5d8e7": {
+    "title": "Usulan: Baru",
+    "description": "Deskripsi pengguna: laptop tidak mau menyala\n\nAssessment: Tidak ada gejala atau kategori lokal yang dapat dipetakan dari deskripsi ini. Masalah belum dikenal oleh Knowledge Base lokal.",
+    "proposal_id": "19a5d8e7",
+    "category": "",
+    "symptoms": [],
+    "suggested_checks": [
+      "Catat gejala secara rinci: kapan muncul, apa yang berubah, dan pesan error yang terlihat.",
+      "Coba pemeriksaan dasar daya, layar eksternal, dan suhu perangkat.",
+      "Pilih gejala manual pada daftar aplikasi jika ada yang mendekati.",
+      "Simpan data penting bila perangkat masih dapat digunakan."
+    ],
+    "suggested_solutions": [
+      "Gunakan pemilihan gejala manual untuk melanjutkan diagnosis lokal.",
+      "Jika masalah berulang atau mengganggu pekerjaan, hubungi teknisi/service center."
+    ],
+    "citations": [],
+    "source_type": "local_guidance",
+    "status": "needs_revision",
+    "created_at": "2026-12-08T19:36:01.474856",
+    "updated_at": "2026-12-09T06:12:08.001642",
+    "review_note": ""
+  },
+  "5e319ea2": {
+    "title": "Usulan: Baru",
+    "description": "Deskripsi pengguna: laptop tidak mau menyala\n\nAssessment: Tidak ada gejala atau kategori lokal yang dapat dipetakan dari deskripsi ini. Masalah belum dikenal oleh Knowledge Base lokal.",
+    "proposal_id": "5e319ea2",
+    "category": "",
+    "symptoms": [],
+    "suggested_checks": [
+      "Catat gejala secara rinci: kapan muncul, apa yang berubah, dan pesan error yang terlihat.",
+      "Coba pemeriksaan dasar daya, layar eksternal, dan suhu perangkat.",
+      "Pilih gejala manual pada daftar aplikasi jika ada yang mendekati.",
+      "Simpan data penting bila perangkat masih dapat digunakan."
+    ],
+    "suggested_solutions": [
+      "Gunakan pemilihan gejala manual untuk melanjutkan diagnosis lokal.",
+      "Jika masalah berulang atau mengganggu pekerjaan, hubungi teknisi/service center."
+    ],
+    "citations": [],
+    "source_type": "local_guidance",
+    "status": "pending",
+    "created_at": "2026-12-08T19:44:35.855223",
+    "updated_at": "2026-12-08T19:44:35.855232",
+    "review_note": ""
+  },
+  "64f56468": {
+    "title": "Usulan: Baru",
+    "description": "Deskripsi pengguna: komputer panas dan kipas kencang\n\nAssessment: Masalah memiliki gejala/kode BSOD yang dikenali, kategori lokal yang valid, serta pemeriksaan dan rekomendasi yang tersedia.",
+    "proposal_id": "64f56468",
+    "category": "overheating",
+    "symptoms": [
+      "sym_fan_loud_hot"
+    ],
+    "suggested_checks": [],
+    "suggested_solutions": [],
+    "citations": [],
+    "source_type": "local_guidance",
+    "status": "pending",
+    "created_at": "2026-12-08T19:44:35.889435",
+    "updated_at": "2026-12-08T19:44:35.889452",
+    "review_note": ""
+  },
+  "137e84f0": {
+    "title": "Usulan: Baru",
+    "description": "Deskripsi pengguna: laptop panas dan kipas kencang\n\nAssessment: Masalah memiliki gejala/kode BSOD yang dikenali, kategori lokal yang valid, serta pemeriksaan dan rekomendasi yang tersedia.",
+    "proposal_id": "137e84f0",
+    "category": "overheating",
+    "symptoms": [
+      "sym_fan_loud_hot"
+    ],
+    "suggested_checks": [],
+    "suggested_solutions": [],
+    "citations": [],
+    "source_type": "local_guidance",
+    "status": "pending",
+    "created_at": "2026-12-08T19:44:35.929148",
+    "updated_at": "2026-12-08T19:44:35.929167",
+    "review_note": ""
+  },
+  "4f5ebe91": {
+    "title": "Usulan: Baru",
+    "description": "Deskripsi pengguna: layar biru\n\nAssessment: Masalah hanya memiliki kecocokan sebagian atau cakupan lokal belum lengkap. Diperlukan klarifikasi atau pemeriksaan tambahan sebelum diagnosis.",
+    "proposal_id": "4f5ebe91",
+    "category": "driver_software, ram_memory",
+    "symptoms": [
+      "sym_bsod_driver",
+      "sym_bsod_memory_management"
+    ],
+    "suggested_checks": [
+      "Sambungkan laptop ke monitor eksternal bila tersedia.",
+      "Naikkan kecerahan layar dan coba kombinasi tombol fungsi untuk layar eksternal.",
+      "Perhatikan apakah ada suara boot atau lampu indikator saat perangkat dinyalakan.",
+      "Pastikan kabel display/monitor eksternal terpasang dengan benar."
+    ],
+    "suggested_solutions": [
+      "Gunakan monitor eksternal untuk menentukan apakah masalah ada pada panel laptop.",
+      "Jika tampilan muncul di monitor eksternal, cadangkan data sebelum meminta perbaikan.",
+      "Jika layar tetap gelap, hubungi teknisi untuk pemeriksaan panel/kabel display."
+    ],
+    "citations": [],
+    "source_type": "local_guidance",
+    "status": "pending",
+    "created_at": "2026-12-08T19:44:35.979286",
+    "updated_at": "2026-12-08T19:44:35.979308",
+    "review_note": ""
+  },
+  "830083e5": {
+    "title": "Usulan: Baru",
+    "description": "Deskripsi pengguna: komputer panas\n\nAssessment: Masalah memiliki gejala/kode BSOD yang dikenali, kategori lokal yang valid, serta pemeriksaan dan rekomendasi yang tersedia.",
+    "proposal_id": "830083e5",
+    "category": "overheating",
+    "symptoms": [
+      "sym_fan_loud_hot"
+    ],
+    "suggested_checks": [],
+    "suggested_solutions": [],
+    "citations": [],
+    "source_type": "local_guidance",
+    "status": "approved",
+    "created_at": "2026-12-08T19:44:36.038071",
+    "updated_at": "2026-12-09T16:12:05.006604",
+    "review_note": "Need more info"
+  }
+}

@@ -105,45 +105,97 @@ _BSOD_HEX_MAP: dict[str, str] = {
     "0x00000024": "NTFS_FILE_SYSTEM",
 }
 
+# Pernyataan bahwa pengguna tidak memiliki kode BSOD.
+_NO_CODE_VALUES: frozenset[str] = frozenset(
+    {
+        "-",
+        "none",
+        "n/a",
+        "tidak ada",
+        "tidak ada kode error",
+        "tidak ada kode bsod",
+        "tanpa kode error",
+        "no code",
+        "no bsod",
+    }
+)
+
+_HEX_TOKEN_RE = re.compile(r"^(?:0[xX])?([0-9A-Fa-f]+)$")
+_NAME_HEX_RE = re.compile(
+    r"^([A-Za-z_][A-Za-z0-9_]*)(?:\s*\(?\s*(0[xX][0-9A-Fa-f]+|[0-9A-Fa-f]+)\s*\)?)?$"
+)
+
+
+def _normalize_hex(raw: str) -> str:
+    """Normalisasi kode hex ke bentuk kanonik lowercase berawalan 0x."""
+    value = raw.strip()
+    if value[:2].lower() == "0x":
+        value = value[2:]
+    return f"0x{value.lower()}"
+
+
+def _normalize_no_code_text(text: str) -> str:
+    """Normalisasi frasa no-code tanpa merusak bentuk seperti n/a atau -."""
+    return re.sub(r"\s+", " ", text.lower()).strip().strip(" .,;:!?")
+
+
 def validate_bsod_code(input_str: str) -> dict[str, Any]:
-    """Validasi input BSOD nama atau kode hexadecimal."""
+    """Validasi input BSOD nama atau kode hexadecimal.
+
+    Status yang dikembalikan:
+    - ``empty``: input kosong.
+    - ``no_code``: pengguna menyatakan tidak ada kode BSOD.
+    - ``valid``: nama/hex valid dan cocok dengan basis pengetahuan.
+    - ``conflict``: nama dan hex valid tetapi menunjukkan kode berbeda.
+    - ``unknown_code``: format hex valid tetapi belum terdaftar.
+    - ``unknown``: nama kode berformat wajar tetapi belum terdaftar.
+    - ``invalid_format``: input bukan kode BSOD.
+    """
     text = (input_str or "").strip()
     if not text:
         return {"status": "empty"}
 
-    # Pattern: NAMA (0xHEX) atau hanya NAMA atau hanya 0xHEX
-    match = re.match(r"^([a-zA-Z_]+)(?:\s*\(?([xX0-9a-fA-F]+)\)?)?$", text)
-    if not match:
-        # Mungkin hanya hex
-        if re.match(r"^[xX0-9a-fA-F]+$", text):
-            hex_code = text.upper() if text.startswith("0X") else f"0x{text.upper()}"
-            if hex_code in _BSOD_HEX_MAP:
-                name = _BSOD_HEX_MAP[hex_code]
-                return {"status": "valid", "canonical": BSOD_MAP[name]}
-            return {"status": "unknown_code", "code": hex_code}
-        return {"status": "invalid_format"}
+    if _normalize_no_code_text(text) in _NO_CODE_VALUES:
+        return {"status": "no_code"}
 
-    name_part = match.group(1).upper()
-    hex_part = match.group(2).upper() if match.group(2) else None
-    if hex_part and not hex_part.startswith("0X"):
-        hex_part = f"0X{hex_part}"
+    name_match = _NAME_HEX_RE.match(text)
+    if name_match:
+        name_part = name_match.group(1).upper()
+        hex_part_raw = name_match.group(2)
+        found_by_name = BSOD_MAP.get(name_part)
 
-    # Cari di map
-    found_by_name = BSOD_MAP.get(name_part)
-    
-    found_by_hex = None
-    if hex_part and hex_part in _BSOD_HEX_MAP:
-        found_by_hex = BSOD_MAP[_BSOD_HEX_MAP[hex_part]]
+        if hex_part_raw:
+            hex_part = _normalize_hex(hex_part_raw)
+            expected_name = _BSOD_HEX_MAP.get(hex_part)
+            if expected_name:
+                if found_by_name is None or expected_name != name_part:
+                    return {
+                        "status": "conflict",
+                        "name": name_part,
+                        "hex": hex_part,
+                        "expected_name": expected_name,
+                    }
+                return {"status": "valid", "canonical": found_by_name}
 
-    if hex_part and found_by_hex:
-        if name_part and found_by_hex != BSOD_MAP.get(name_part):
-            return {"status": "conflict", "name": name_part, "hex": hex_part, "expected_name": _BSOD_HEX_MAP[hex_part]}
-        return {"status": "valid", "canonical": found_by_hex}
+            # Hex berformat wajar tetapi belum terdaftar. Jika namanya
+            # dikenal, nama tetap dapat dipakai sebagai petunjuk awal.
+            if found_by_name:
+                return {"status": "valid", "canonical": found_by_name}
+            return {"status": "unknown", "name": name_part, "hex": hex_part}
 
-    if found_by_name:
-        return {"status": "valid", "canonical": found_by_name}
-    
-    return {"status": "unknown", "name": name_part, "hex": hex_part}
+        if found_by_name:
+            return {"status": "valid", "canonical": found_by_name}
+        return {"status": "unknown", "name": name_part, "hex": None}
+
+    hex_match = _HEX_TOKEN_RE.match(text)
+    if hex_match:
+        hex_part = _normalize_hex(text)
+        expected_name = _BSOD_HEX_MAP.get(hex_part)
+        if expected_name:
+            return {"status": "valid", "canonical": BSOD_MAP[expected_name]}
+        return {"status": "unknown_code", "code": hex_part}
+
+    return {"status": "invalid_format"}
 
 
 # Ringkasan instruksi per kode BSOD untuk ditampilkan di UI.
@@ -269,6 +321,35 @@ def _contains_phrase(normalized_text: str, phrase: str) -> bool:
     return re.search(pattern, normalized_text) is not None
 
 
+_NEGATION_TOKENS: frozenset[str] = frozenset(
+    {"tidak", "bukan", "belum", "tanpa", "no", "not"}
+)
+_CLAUSE_BOUNDARIES: frozenset[str] = frozenset(
+    {"dan", "atau", "tetapi", "tapi", "namun", "sedangkan", "melainkan"}
+)
+
+
+def _split_clauses(normalized_text: str) -> list[str]:
+    """Pecah teks ternormalisasi per klausa untuk membatasi cakupan negasi."""
+    clauses: list[str] = []
+    current: list[str] = []
+    for token in normalized_text.split():
+        if token in _CLAUSE_BOUNDARIES:
+            if current:
+                clauses.append(" ".join(current))
+                current = []
+            continue
+        current.append(token)
+    if current:
+        clauses.append(" ".join(current))
+    return clauses
+
+
+def _clause_has_negation(clause: str) -> bool:
+    """True jika klausa mengandung kata negasi."""
+    return any(token in _NEGATION_TOKENS for token in clause.split())
+
+
 def match_bsod_code(code: str) -> dict[str, Any]:
     """Cocokkan kode BSOD dengan kandidat gejala pada basis pengetahuan.
 
@@ -317,38 +398,61 @@ def match_free_text(text: str, available_symptom_ids: list[str]) -> dict[str, An
 
     Hanya symptom_id yang terdapat pada ``available_symptom_ids`` yang
     dikembalikan. Hasil tidak pernah menjadi bukti diagnosis otomatis.
+
+    Negasi dibatasi per klausa: alias yang berada dalam klausa berisi
+    "tidak", "bukan", "belum", atau "tanpa" tidak dijadikan kandidat.
     """
     normalized = normalize_text(text)
     if not normalized:
         return {
             "matched_symptoms": [],
             "matched_aliases": [],
+            "negated_aliases": [],
             "unmatched_terms": [],
             "confidence": "none",
             "needs_confirmation": False,
         }
 
     available = set(available_symptom_ids)
+    clauses = _split_clauses(normalized)
     matched_symptoms: list[str] = []
     matched_aliases: list[str] = []
+    negated_aliases: list[str] = []
     matched_alias_tokens: set[str] = set()
+    negated_alias_tokens: set[str] = set()
 
     # Frasa terpanjang diperiksa lebih dulu agar "memory management" menang
     # atas "memory".
     for alias in sorted(ALIAS_MAP, key=len, reverse=True):
         alias_normalized = normalize_text(alias)
-        if not _contains_phrase(normalized, alias_normalized):
-            continue
-        matched_aliases.append(alias_normalized)
-        matched_alias_tokens.update(alias_normalized.split())
-        for symptom_id in ALIAS_MAP[alias]:
-            if symptom_id in available and symptom_id not in matched_symptoms:
-                matched_symptoms.append(symptom_id)
+        positive_match = False
+        negated_match = False
+        for clause in clauses:
+            if not _contains_phrase(clause, alias_normalized):
+                continue
+            if _clause_has_negation(clause):
+                negated_match = True
+            else:
+                positive_match = True
+
+        if positive_match:
+            matched_aliases.append(alias_normalized)
+            matched_alias_tokens.update(alias_normalized.split())
+            for symptom_id in ALIAS_MAP[alias]:
+                if symptom_id in available and symptom_id not in matched_symptoms:
+                    matched_symptoms.append(symptom_id)
+        elif negated_match:
+            negated_aliases.append(alias_normalized)
+            negated_alias_tokens.update(alias_normalized.split())
 
     tokens = normalized.split()
     unmatched_terms: list[str] = []
     for token in tokens:
-        if token in _STOPWORDS or token in matched_alias_tokens:
+        if (
+            token in _STOPWORDS
+            or token in matched_alias_tokens
+            or token in negated_alias_tokens
+        ):
             continue
         if token not in unmatched_terms:
             unmatched_terms.append(token)
@@ -365,6 +469,7 @@ def match_free_text(text: str, available_symptom_ids: list[str]) -> dict[str, An
     return {
         "matched_symptoms": matched_symptoms,
         "matched_aliases": matched_aliases,
+        "negated_aliases": negated_aliases,
         "unmatched_terms": unmatched_terms,
         "confidence": confidence,
         "needs_confirmation": bool(matched_symptoms),
@@ -398,23 +503,38 @@ def suggest_symptoms_from_text(
     if text_result is not None:
         _add(text_result["matched_symptoms"])
 
+    negated_aliases = text_result.get("negated_aliases", []) if text_result else []
+
     if not suggested:
-        summary = (
-            "Belum ada gejala bawaan yang cocok langsung. "
-            "Sistem dapat merumuskan Gejala Tambahan Terstruktur berdasarkan deskripsi atau kode Anda."
-        )
+        if negated_aliases:
+            summary = (
+                "Kata kunci terdeteksi dalam konteks negasi, sehingga tidak dijadikan "
+                "kandidat gejala. Gunakan pemilihan gejala manual bila perlu."
+            )
+        else:
+            summary = (
+                "Belum ada gejala bawaan yang cocok langsung. "
+                "Sistem dapat merumuskan Gejala Tambahan Terstruktur berdasarkan deskripsi atau kode Anda."
+            )
+        match_status = "no_match"
     else:
         names = [all_symptoms[sid]["name"] for sid in suggested]
         summary = (
             f"Ditemukan {len(suggested)} kandidat gejala: " + "; ".join(names) + ". "
             "Konfirmasi sebelum digunakan sebagai gejala awal."
         )
+        match_status = "match" if len(suggested) == 1 else "partial_match"
 
     return {
         "suggested_symptom_ids": suggested,
+        "match_status": match_status,
+        "negated_aliases": negated_aliases,
+        "original_text": text,
+        "bsod_code": bsod_code,
         "bsod_result": bsod_result,
         "text_result": text_result,
         "summary": summary,
+        "requires_confirmation": bool(suggested),
     }
 
 
@@ -428,24 +548,32 @@ def create_user_defined_symptom(
     clean_text = (user_text or "").strip()
     clean_code = (bsod_code or "").strip()
 
-    if not clean_text and not clean_code:
+    # Validasi kode BSOD lebih dulu agar pernyataan no_code tidak disimpan
+    # sebagai kode error pada gejala khusus.
+    bsod_validation = validate_bsod_code(clean_code) if clean_code else None
+    effective_code = (
+        ""
+        if bsod_validation and bsod_validation.get("status") in {"empty", "no_code"}
+        else clean_code
+    )
+
+    if not clean_text and not effective_code:
         return {"success": False, "message": "Input kosong.", "symptom": None}
 
     import hashlib
-    content_hash = hashlib.md5(f"{clean_code}::{clean_text}".encode("utf-8")).hexdigest()[:8]
+    content_hash = hashlib.md5(f"{effective_code}::{clean_text}".encode("utf-8")).hexdigest()[:8]
     symptom_id = f"sym_user_{session_prefix}_{content_hash}"
 
-    # Validasi kode BSOD
-    bsod_validation = validate_bsod_code(clean_code) if clean_code else None
-    
     # Kategori: Prioritaskan input manual, fallback ke BSOD mapping
     final_categories = categories or []
     if not final_categories and bsod_validation and bsod_validation["status"] == "valid":
         final_categories = bsod_validation["canonical"]["candidate_categories"]
 
-    # Keyword inferensi jika tidak ada kategori
+    # Keyword inferensi jika tidak ada kategori. Klausa bernada negasi
+    # dilewati agar "tidak panas" tidak menghasilkan kategori overheating.
     if not final_categories:
         norm_text = normalize_text(clean_text)
+        clauses = _split_clauses(norm_text)
         keyword_cat_map = [
             (("driver", "vga", "display", "gpu", "kartu grafis", "device manager"), "driver_software"),
             (("panas", "overheat", "suhu", "kipas", "thermal", "fan", "mati mendadak"), "overheating"),
@@ -453,8 +581,12 @@ def create_user_defined_symptom(
             (("ram", "memory", "memori", "access violation", "aplikasi crash", "crash acak"), "ram_memory"),
         ]
         for kw, cat in keyword_cat_map:
-            if any(k in norm_text for k in kw) and cat not in final_categories:
-                final_categories.append(cat)
+            for clause in clauses:
+                if _clause_has_negation(clause):
+                    continue
+                if any(k in clause for k in kw) and cat not in final_categories:
+                    final_categories.append(cat)
+                    break
 
     if not final_categories:
         return {
@@ -477,10 +609,10 @@ def create_user_defined_symptom(
 
     symptom_obj = {
         "id": symptom_id,
-        "name": f"Laporan: {clean_code or 'Gejala Tambahan'}",
+        "name": f"Laporan: {effective_code or 'Gejala Tambahan'}",
         "description": clean_text,
         "source": "user_report",
-        "error_code": clean_code,
+        "error_code": effective_code,
         "related_categories": final_categories,
         "candidate_tests": list(set(tests)),
         "uncertainty_notes": ["Berdasarkan laporan pengguna."],
