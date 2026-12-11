@@ -1,0 +1,322 @@
+[
+  {
+    "case_id": "eval_oh_01",
+    "category": "overheating",
+    "iterations": 3,
+    "times_ms": [
+      39.985425,
+      66.258328,
+      29.977345
+    ],
+    "mean_ms": 45.407032666666666,
+    "median_ms": 39.985425,
+    "mode_ms": 39.985425,
+    "stdev_ms": 18.73827110834979,
+    "min_ms": 29.977345,
+    "max_ms": 66.258328
+  },
+  {
+    "case_id": "eval_oh_02",
+    "category": "overheating",
+    "iterations": 3,
+    "times_ms": [
+      29.103464,
+      27.600983,
+      28.625293
+    ],
+    "mean_ms": 28.443246666666667,
+    "median_ms": 28.625293,
+    "mode_ms": 29.103464,
+    "stdev_ms": 0.7676053279194543,
+    "min_ms": 27.600983,
+    "max_ms": 29.103464
+  },
+  {
+    "case_id": "eval_oh_03",
+    "category": "overheating",
+    "iterations": 3,
+    "times_ms": [
+      33.057315,
+      30.989438,
+      31.972629
+    ],
+    "mean_ms": 32.00646066666667,
+    "median_ms": 31.972629,
+    "mode_ms": 33.057315,
+    "stdev_ms": 1.0343535459572497,
+    "min_ms": 30.989438,
+    "max_ms": 33.057315
+  },
+  {
+    "case_id": "eval_oh_04",
+    "category": "overheating",
+    "iterations": 3,
+    "times_ms": [
+      89.783032,
+      129.892323,
+      84.345263
+    ],
+    "mean_ms": 101.34020600000001,
+    "median_ms": 89.783032,
+    "mode_ms": 89.783032,
+    "stdev_ms": 24.875889367228805,
+    "min_ms": 84.345263,
+    "max_ms": 129.892323
+  },
+  {
+    "case_id": "eval_drv_01",
+    "category": "driver_software",
+    "iterations": 3,
+    "times_ms": [
+      42.426701,
+      49.354939,
+      41.684544
+    ],
+    "mean_ms": 44.488728,
+    "median_ms": 42.426701,
+    "mode_ms": 42.426701,
+    "stdev_ms": 4.230568091350499,
+    "min_ms": 41.684544,
+    "max_ms": 49.354939
+  },
+  {
+    "case_id": "eval_drv_02",
+    "category": "driver_software",
+    "iterations": 3,
+    "times_ms": [
+      47.61745,
+      64.065201,
+      45.637883
+    ],
+    "mean_ms": 52.440178,
+    "median_ms": 47.61745,
+    "mode_ms": 47.61745,
+    "stdev_ms": 10.116103063421656,
+    "min_ms": 45.637883,
+    "max_ms": 64.065201
+  },
+  {
+    "case_id": "eval_drv_03",
+    "category": "driver_software",
+    "iterations": 3,
+    "times_ms": [
+      45.834491,
+      49.74943,
+      44.559102
+    ],
+    "mean_ms": 46.714341,
+    "median_ms": 45.834491,
+    "mode_ms": 45.834491,
+    "stdev_ms": 2.7047140706128223,
+    "min_ms": 44.559102,
+    "max_ms": 49.74943
+  },
+  {
+    "case_id": "eval_drv_04",
+    "category": "driver_software",
+    "iterations": 3,
+    "times_ms": [
+      222.755935,
+      136.312993,
+      135.958051
+    ],
+    "mean_ms": 165.008993,
+    "median_ms": 136.312993,
+    "mode_ms": 222.755935,
+    "stdev_ms": 50.01063365644713,
+    "min_ms": 135.958051,
+    "max_ms": 222.755935
+  },
+  {
+    "case_id": "eval_stg_01",
+    "category": "storage_disk",
+    "iterations": 3,
+    "times_ms": [
+      35.885339,
+      37.882665,
+      39.241825
+    ],
+    "mean_ms": 37.669943,
+    "median_ms": 37.882665,
+    "mode_ms": 35.885339,
+    "stdev_ms": 1.688323888953774,
+    "min_ms": 35.885339,
+    "max_ms": 39.241825
+  },
+  {
+    "case_id": "eval_stg_02",
+    "category": "storage_disk",
+    "iterations": 3,
+    "times_ms": [
+      37.846613,
+      34.558548,
+      35.041783
+    ],
+    "mean_ms": 35.815648,
+    "median_ms": 35.041783,
+    "mode_ms": 37.846613,
+    "stdev_ms": 1.775385349642435,
+    "min_ms": 34.558548,
+    "max_ms": 37.846613
+  },
+  {
+    "case_id": "eval_stg_03",
+    "category": "storage_disk",
+    "iterations": 3,
+    "times_ms": [
+      39.423635,
+      37.430168,
+      38.14717
+    ],
+    "mean_ms": 38.33365766666667,
+    "median_ms": 38.14717,
+    "mode_ms": 39.423635,
+    "stdev_ms": 1.0097330871999433,
+    "min_ms": 37.430168,
+    "max_ms": 39.423635
+  },
+  {
+    "case_id": "eval_stg_04",
+    "category": "storage_disk",
+    "iterations": 3,
+    "times_ms": [
+      288.143071,
+      280.137866,
+      286.227689
+    ],
+    "mean_ms": 284.83620866666666,
+    "median_ms": 286.227689,
+    "mode_ms": 288.143071,
+    "stdev_ms": 4.180070562986529,
+    "min_ms": 280.137866,
+    "max_ms": 288.143071
+  },
+  {
+    "case_id": "eval_ram_01",
+    "category": "ram_memory",
+    "iterations": 3,
+    "times_ms": [
+      103.975716,
+      102.826282,
+      176.295278
+    ],
+    "mean_ms": 127.69909200000001,
+    "median_ms": 103.975716,
+    "mode_ms": 103.975716,
+    "stdev_ms": 42.08945556716118,
+    "min_ms": 102.826282,
+    "max_ms": 176.295278
+  },
+  {
+    "case_id": "eval_ram_02",
+    "category": "ram_memory",
+    "iterations": 3,
+    "times_ms": [
+      268.073916,
+      240.003213,
+      153.894116
+    ],
+    "mean_ms": 220.65708166666667,
+    "median_ms": 240.003213,
+    "mode_ms": 268.073916,
+    "stdev_ms": 59.497573733598045,
+    "min_ms": 153.894116,
+    "max_ms": 268.073916
+  },
+  {
+    "case_id": "eval_ram_03",
+    "category": "ram_memory",
+    "iterations": 3,
+    "times_ms": [
+      456.515383,
+      410.809198,
+      428.947852
+    ],
+    "mean_ms": 432.090811,
+    "median_ms": 428.947852,
+    "mode_ms": 456.515383,
+    "stdev_ms": 23.0146144931936,
+    "min_ms": 410.809198,
+    "max_ms": 456.515383
+  },
+  {
+    "case_id": "eval_mixed_01",
+    "category": "driver_software",
+    "iterations": 3,
+    "times_ms": [
+      129.693974,
+      127.517989,
+      130.499712
+    ],
+    "mean_ms": 129.237225,
+    "median_ms": 129.693974,
+    "mode_ms": 129.693974,
+    "stdev_ms": 1.5424437587584785,
+    "min_ms": 127.517989,
+    "max_ms": 130.499712
+  },
+  {
+    "case_id": "eval_mixed_02",
+    "category": "storage_disk",
+    "iterations": 3,
+    "times_ms": [
+      95.642785,
+      100.607102,
+      92.289696
+    ],
+    "mean_ms": 96.179861,
+    "median_ms": 95.642785,
+    "mode_ms": 95.642785,
+    "stdev_ms": 4.184632434819211,
+    "min_ms": 92.289696,
+    "max_ms": 100.607102
+  },
+  {
+    "case_id": "eval_mixed_03",
+    "category": "overheating",
+    "iterations": 3,
+    "times_ms": [
+      81.082222,
+      80.091456,
+      83.310495
+    ],
+    "mean_ms": 81.49472433333334,
+    "median_ms": 81.082222,
+    "mode_ms": 81.082222,
+    "stdev_ms": 1.6486878577021022,
+    "min_ms": 80.091456,
+    "max_ms": 83.310495
+  },
+  {
+    "case_id": "eval_mixed_04",
+    "category": "storage_disk",
+    "iterations": 3,
+    "times_ms": [
+      484.483601,
+      500.166747,
+      1116.882289
+    ],
+    "mean_ms": 700.5108789999999,
+    "median_ms": 500.166747,
+    "mode_ms": 484.483601,
+    "stdev_ms": 360.67347222405385,
+    "min_ms": 484.483601,
+    "max_ms": 1116.882289
+  },
+  {
+    "case_id": "eval_mixed_05",
+    "category": "mixed",
+    "iterations": 3,
+    "times_ms": [
+      1919.786086,
+      1048.455607,
+      898.015253
+    ],
+    "mean_ms": 1288.7523153333334,
+    "median_ms": 1048.455607,
+    "mode_ms": 1919.786086,
+    "stdev_ms": 551.6437163779307,
+    "min_ms": 898.015253,
+    "max_ms": 1919.786086
+  }
+]
