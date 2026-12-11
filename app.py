@@ -40,6 +40,12 @@ from core.knowledge_proposals import (
     create_proposal_from_guidance,
     get_proposal_queue,
 )
+from core.knowledge_integration import (
+    IntegrationLogError,
+    build_integration_preview,
+    get_integration_status,
+    integrate_proposal,
+)
 from core.symptom_matcher import (
     create_user_defined_symptom,
     suggest_symptoms_from_text,
@@ -2839,6 +2845,119 @@ def _apply_proposal_review(
     return True, f"Proposal berhasil diubah menjadi '{PROPOSAL_STATUS_LABELS.get(status, status)}'."
 
 
+def render_integration_panel(proposal: KnowledgeProposal) -> None:
+    """Panel pratinjau & integrasi eksplisit proposal approved ke Knowledge Base."""
+    st.markdown("**Integrasi ke Knowledge Base**")
+
+    try:
+        integrated = get_integration_status(proposal.proposal_id)
+    except IntegrationLogError as exc:
+        st.error(f"Log integrasi tidak dapat dibaca: {exc}. Integrasi diblokir sampai log diperbaiki.")
+        return
+
+    if integrated:
+        st.success(
+            "Proposal sudah diintegrasikan sebagai symptom "
+            f"'{integrated.get('symptom_id', '-')}' pada "
+            f"{integrated.get('integrated_at', '-')}."
+        )
+        return
+
+    if proposal.status != "approved":
+        st.caption(
+            "Integrasi hanya tersedia untuk proposal berstatus Approved. "
+            f"Status saat ini: {PROPOSAL_STATUS_LABELS.get(proposal.status, proposal.status)}."
+        )
+        return
+
+    preview = build_integration_preview(proposal)
+
+    with st.expander("Preview Integrasi ke Knowledge Base", expanded=True):
+        st.markdown("**Judul pengetahuan:** " + (preview.get("title") or "-"))
+        st.markdown("**Deskripsi masalah:**")
+        st.write(preview.get("description") or "-")
+
+        cats = preview.get("categories") or []
+        st.markdown(
+            "**Kategori yang dipetakan:** "
+            + (", ".join(cats) if cats else "(tidak ada kategori valid)")
+        )
+        raw_cat = preview.get("raw_category") or ""
+        if raw_cat:
+            st.caption(f"Kategori proposal asli: {raw_cat}")
+
+        refs = preview.get("referenced_symptoms") or []
+        if refs:
+            st.markdown("**Gejala KB yang dirujuk:**")
+            for item in refs:
+                label = item.get("name") or "(tidak ditemukan)"
+                st.markdown(f"- `{item.get('id')}` - {label}")
+
+        checks = preview.get("checks") or []
+        if checks:
+            st.markdown("**Langkah pemeriksaan:**")
+            st.markdown("\n".join(f"- {item}" for item in checks))
+
+        solutions = preview.get("solutions") or []
+        if solutions:
+            st.markdown("**Solusi:**")
+            st.markdown("\n".join(f"- {item}" for item in solutions))
+
+        references = preview.get("references") or []
+        st.markdown(
+            "**Referensi/sumber:** "
+            + (f"{len(references)} referensi" if references else "tidak ada (panduan lokal)")
+        )
+        for ref in references:
+            ref_title = ref.get("title", "Tanpa Judul")
+            ref_url = ref.get("url", "")
+            st.markdown(f"- {ref_title}" + (f": {ref_url}" if ref_url else ""))
+
+        incomplete = preview.get("incomplete") or []
+        if incomplete:
+            st.warning("Informasi belum lengkap: " + ", ".join(incomplete) + ".")
+
+        duplicates = preview.get("duplicates") or []
+        if duplicates:
+            st.warning("Potensi duplikasi: " + " ".join(duplicates))
+
+        proposed = preview.get("proposed_symptom")
+        if proposed:
+            st.markdown("**Representasi di Knowledge Base (symptom baru):**")
+            st.markdown(f"- ID: `{proposed.get('id')}`")
+            st.markdown(f"- Nama: {proposed.get('name')}")
+            st.markdown(
+                "- Kategori: "
+                + ", ".join(proposed.get("related_categories") or [])
+            )
+            st.markdown(f"- Sumber: {proposed.get('source')}")
+            st.caption(
+                "Hanya symptom baru yang ditambahkan; tidak membuat diagnostic_test "
+                "baru dan tidak mengubah cost relatif UCS."
+            )
+
+    issues = preview.get("issues") or []
+    for issue in issues:
+        st.error(issue)
+
+    can_integrate = bool(preview.get("valid"))
+    if st.button(
+        "Integrasikan ke Knowledge Base",
+        key=f"btn_integrate_{proposal.proposal_id}",
+        type="primary",
+        use_container_width=True,
+        disabled=not can_integrate,
+    ):
+        result = integrate_proposal(proposal)
+        if result.get("success"):
+            st.success(
+                f"{result.get('message')} Symptom: {result.get('symptom_id')}. "
+                f"Backup: {result.get('backup_path')}."
+            )
+        else:
+            st.error(f"Integrasi gagal: {result.get('message')}")
+
+
 def render_proposal_queue_section(queue: KnowledgeProposalQueue | None = None) -> None:
     """Bagian UI Knowledge Proposal Queue: statistik, daftar, detail, review."""
     if queue is None:
@@ -2985,6 +3104,8 @@ def render_proposal_queue_section(queue: KnowledgeProposalQueue | None = None) -
             else:
                 st.error(message)
 
+        st.write("")
+        render_integration_panel(proposal)
 
 def render_free_text_panel(
     symptoms: dict[str, dict[str, Any]],
