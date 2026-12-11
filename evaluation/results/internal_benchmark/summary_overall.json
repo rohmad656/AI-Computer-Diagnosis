@@ -1,0 +1,10 @@
+{
+  "total_cases": 200,
+  "total_measurements": 4000,
+  "iterations_per_case": 20,
+  "overall_mean_ms": 799.0307172685,
+  "overall_median_ms": 332.87559650000003,
+  "overall_stdev_ms": 931.1267704472193,
+  "overall_min_ms": 27.221701,
+  "overall_max_ms": 7838.179561
+}
