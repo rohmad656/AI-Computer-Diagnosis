@@ -1,0 +1,212 @@
+{
+  "1f14c73f-821": {
+    "transaction_id": "1f14c73f-821",
+    "proposal_id": "test1",
+    "symptom_id": "sym_integrated_test1",
+    "status": "committed",
+    "phase": "backup_done",
+    "symptoms_path": "/tmp/h39_test_td7hpivm/symptoms.json",
+    "integrations_path": "/tmp/h39_test_td7hpivm/knowledge_integrations.json",
+    "backup_path": "/tmp/h39_test_td7hpivm/backups/symptoms.20261211T091357870410.json",
+    "kb_sha_before": "c2e034dcc0930d5332aa631693486eb7b90469825f494126935e326dfc55886b",
+    "categories": [
+      "overheating"
+    ],
+    "references": [],
+    "integrated_at": "2026-12-11T09:13:57.870318",
+    "started_at": "2026-12-11T09:13:57.870859",
+    "updated_at": "2026-12-11T09:13:57.958779",
+    "kb_written": true,
+    "log_written": true,
+    "kb_sha_after": "7a8a3ec1ddd21707e966da844e66dd270f18c8faef1b4365ce340b4dc4d7b571"
+  },
+  "e9f6e265-47e": {
+    "transaction_id": "e9f6e265-47e",
+    "proposal_id": "prop-valid-1",
+    "symptom_id": "sym_integrated_prop-valid-1",
+    "status": "committed",
+    "phase": "backup_done",
+    "symptoms_path": "/tmp/pytest-of-rohmad/pytest-10/test_integration_writes_valid_0/symptoms.json",
+    "integrations_path": "/tmp/pytest-of-rohmad/pytest-10/test_integration_writes_valid_0/knowledge_integrations.json",
+    "backup_path": "/tmp/pytest-of-rohmad/pytest-10/test_integration_writes_valid_0/backups/symptoms.20261211T091908122796.json",
+    "kb_sha_before": "c2e034dcc0930d5332aa631693486eb7b90469825f494126935e326dfc55886b",
+    "categories": [
+      "overheating"
+    ],
+    "references": [],
+    "integrated_at": "2026-12-11T09:19:08.122725",
+    "started_at": "2026-12-11T09:19:08.123327",
+    "updated_at": "2026-12-11T09:19:08.198489",
+    "kb_written": true,
+    "log_written": true,
+    "kb_sha_after": "e947a467a0dae52aabb0a4db0790046789053ab87ee30127fbc9f1371643cafd"
+  },
+  "5a2c9569-117": {
+    "transaction_id": "5a2c9569-117",
+    "proposal_id": "prop-valid-1",
+    "symptom_id": "sym_integrated_prop-valid-1",
+    "status": "committed",
+    "phase": "backup_done",
+    "symptoms_path": "/tmp/pytest-of-rohmad/pytest-10/test_repeated_integration_no_d0/symptoms.json",
+    "integrations_path": "/tmp/pytest-of-rohmad/pytest-10/test_repeated_integration_no_d0/knowledge_integrations.json",
+    "backup_path": "/tmp/pytest-of-rohmad/pytest-10/test_repeated_integration_no_d0/backups/symptoms.20261211T091908320862.json",
+    "kb_sha_before": "c2e034dcc0930d5332aa631693486eb7b90469825f494126935e326dfc55886b",
+    "categories": [
+      "overheating"
+    ],
+    "references": [],
+    "integrated_at": "2026-12-11T09:19:08.320799",
+    "started_at": "2026-12-11T09:19:08.321166",
+    "updated_at": "2026-12-11T09:19:08.388837",
+    "kb_written": true,
+    "log_written": true,
+    "kb_sha_after": "85352d2b53b5a5d8c221f243e1c9fc84401632b6dbc1bbb8c17270cb178b0d18"
+  },
+  "6196eeef-dad": {
+    "transaction_id": "6196eeef-dad",
+    "proposal_id": "prop-valid-1",
+    "symptom_id": "sym_integrated_prop-valid-1",
+    "status": "committed",
+    "phase": "backup_done",
+    "symptoms_path": "/tmp/pytest-of-rohmad/pytest-10/test_backup_created_and_not_ov0/symptoms.json",
+    "integrations_path": "/tmp/pytest-of-rohmad/pytest-10/test_backup_created_and_not_ov0/knowledge_integrations.json",
+    "backup_path": "/tmp/pytest-of-rohmad/pytest-10/test_backup_created_and_not_ov0/backups/symptoms.20261211T091908691931.json",
+    "kb_sha_before": "c2e034dcc0930d5332aa631693486eb7b90469825f494126935e326dfc55886b",
+    "categories": [
+      "overheating"
+    ],
+    "references": [],
+    "integrated_at": "2026-12-11T09:19:08.691865",
+    "started_at": "2026-12-11T09:19:08.692272",
+    "updated_at": "2026-12-11T09:19:08.759216",
+    "kb_written": true,
+    "log_written": true,
+    "kb_sha_after": "8c61c31bb86fbe0987b4e5164c2a7ee774022c34f432a2652e068d7fb80a2ad6"
+  },
+  "2d7e2afa-c86": {
+    "transaction_id": "2d7e2afa-c86",
+    "proposal_id": "prop-valid-2",
+    "symptom_id": "sym_integrated_prop-valid-2",
+    "status": "committed",
+    "phase": "backup_done",
+    "symptoms_path": "/tmp/pytest-of-rohmad/pytest-10/test_backup_created_and_not_ov0/symptoms.json",
+    "integrations_path": "/tmp/pytest-of-rohmad/pytest-10/test_backup_created_and_not_ov0/knowledge_integrations.json",
+    "backup_path": "/tmp/pytest-of-rohmad/pytest-10/test_backup_created_and_not_ov0/backups/symptoms.20261211T091908789468.json",
+    "kb_sha_before": "8c61c31bb86fbe0987b4e5164c2a7ee774022c34f432a2652e068d7fb80a2ad6",
+    "categories": [
+      "overheating"
+    ],
+    "references": [],
+    "integrated_at": "2026-12-11T09:19:08.789383",
+    "started_at": "2026-12-11T09:19:08.789876",
+    "updated_at": "2026-12-11T09:19:08.846460",
+    "kb_written": true,
+    "log_written": true,
+    "kb_sha_after": "ea71a1fc25e78dea6008c3241b5f95dd1aa5ba9619b4bc30d3ba1d859de75f54"
+  },
+  "dc78c1a7-af1": {
+    "transaction_id": "dc78c1a7-af1",
+    "proposal_id": "prop-valid-1",
+    "symptom_id": "sym_integrated_prop-valid-1",
+    "status": "committed",
+    "phase": "backup_done",
+    "symptoms_path": "/tmp/pytest-of-rohmad/pytest-10/test_history_preserved0/symptoms.json",
+    "integrations_path": "/tmp/pytest-of-rohmad/pytest-10/test_history_preserved0/knowledge_integrations.json",
+    "backup_path": "/tmp/pytest-of-rohmad/pytest-10/test_history_preserved0/backups/symptoms.20261211T091908939833.json",
+    "kb_sha_before": "c2e034dcc0930d5332aa631693486eb7b90469825f494126935e326dfc55886b",
+    "categories": [
+      "overheating"
+    ],
+    "references": [],
+    "integrated_at": "2026-12-11T09:19:08.939797",
+    "started_at": "2026-12-11T09:19:08.940026",
+    "updated_at": "2026-12-11T09:19:08.977334",
+    "kb_written": true,
+    "log_written": true,
+    "kb_sha_after": "2af353851bfa5606f3ea1b075c068ef38c796e322cb604f1bd8ae0995ac49780"
+  },
+  "091ee854-d04": {
+    "transaction_id": "091ee854-d04",
+    "proposal_id": "prop-valid-1",
+    "symptom_id": "sym_integrated_prop-valid-1",
+    "status": "committed",
+    "phase": "backup_done",
+    "symptoms_path": "/tmp/pytest-of-rohmad/pytest-10/test_real_kb_not_modified_by_t0/symptoms.json",
+    "integrations_path": "/tmp/pytest-of-rohmad/pytest-10/test_real_kb_not_modified_by_t0/knowledge_integrations.json",
+    "backup_path": "/tmp/pytest-of-rohmad/pytest-10/test_real_kb_not_modified_by_t0/backups/symptoms.20261211T091909091461.json",
+    "kb_sha_before": "c2e034dcc0930d5332aa631693486eb7b90469825f494126935e326dfc55886b",
+    "categories": [
+      "overheating"
+    ],
+    "references": [],
+    "integrated_at": "2026-12-11T09:19:09.091426",
+    "started_at": "2026-12-11T09:19:09.091640",
+    "updated_at": "2026-12-11T09:19:09.168654",
+    "kb_written": true,
+    "log_written": true,
+    "kb_sha_after": "6902834de588cfcb32af3a9c4d637420033cbc179fc698b3f9b262bff7c50a0e"
+  },
+  "1eed0675-d19": {
+    "transaction_id": "1eed0675-d19",
+    "proposal_id": "prop-valid-1",
+    "symptom_id": "sym_integrated_prop-valid-1",
+    "status": "committed",
+    "phase": "backup_done",
+    "symptoms_path": "/tmp/pytest-of-rohmad/pytest-10/test_integration_does_not_touc0/symptoms.json",
+    "integrations_path": "/tmp/pytest-of-rohmad/pytest-10/test_integration_does_not_touc0/knowledge_integrations.json",
+    "backup_path": "/tmp/pytest-of-rohmad/pytest-10/test_integration_does_not_touc0/backups/symptoms.20261211T091909290756.json",
+    "kb_sha_before": "c2e034dcc0930d5332aa631693486eb7b90469825f494126935e326dfc55886b",
+    "categories": [
+      "overheating"
+    ],
+    "references": [],
+    "integrated_at": "2026-12-11T09:19:09.290682",
+    "started_at": "2026-12-11T09:19:09.291134",
+    "updated_at": "2026-12-11T09:19:09.351226",
+    "kb_written": true,
+    "log_written": true,
+    "kb_sha_after": "7ea37dbe4068947ec36e81a21c8ad899ac70e81561fc74e560c8ebfc62e222ff"
+  },
+  "335482b6-ef4": {
+    "transaction_id": "335482b6-ef4",
+    "proposal_id": "prop-valid-1",
+    "symptom_id": "sym_integrated_prop-valid-1",
+    "status": "committed",
+    "phase": "backup_done",
+    "symptoms_path": "/tmp/pytest-of-rohmad/pytest-10/test_integrated_symptom_read_b0/symptoms.json",
+    "integrations_path": "/tmp/pytest-of-rohmad/pytest-10/test_integrated_symptom_read_b0/knowledge_integrations.json",
+    "backup_path": "/tmp/pytest-of-rohmad/pytest-10/test_integrated_symptom_read_b0/backups/symptoms.20261211T091909473794.json",
+    "kb_sha_before": "c2e034dcc0930d5332aa631693486eb7b90469825f494126935e326dfc55886b",
+    "categories": [
+      "overheating"
+    ],
+    "references": [],
+    "integrated_at": "2026-12-11T09:19:09.473718",
+    "started_at": "2026-12-11T09:19:09.474218",
+    "updated_at": "2026-12-11T09:19:09.532190",
+    "kb_written": true,
+    "log_written": true,
+    "kb_sha_after": "00a29239de920d8cd0d9761d8ae7034f0aa9d405bd4962a98a6c347ea2e49347"
+  },
+  "b011ae64-791": {
+    "transaction_id": "b011ae64-791",
+    "proposal_id": "prop-valid-1",
+    "symptom_id": "sym_integrated_prop-valid-1",
+    "status": "committed",
+    "phase": "backup_done",
+    "symptoms_path": "/tmp/pytest-of-rohmad/pytest-10/test_old_ucs_diagnosis_still_w0/symptoms.json",
+    "integrations_path": "/tmp/pytest-of-rohmad/pytest-10/test_old_ucs_diagnosis_still_w0/knowledge_integrations.json",
+    "backup_path": "/tmp/pytest-of-rohmad/pytest-10/test_old_ucs_diagnosis_still_w0/backups/symptoms.20261211T091909659478.json",
+    "kb_sha_before": "c2e034dcc0930d5332aa631693486eb7b90469825f494126935e326dfc55886b",
+    "categories": [
+      "overheating"
+    ],
+    "references": [],
+    "integrated_at": "2026-12-11T09:19:09.659407",
+    "started_at": "2026-12-11T09:19:09.659866",
+    "updated_at": "2026-12-11T09:19:09.719219",
+    "kb_written": true,
+    "log_written": true,
+    "kb_sha_after": "e8de5f6f9efd3d62b8b78f133c009cfe082ca771d00722ce2ffba9e4330fc598"
+  }
+}
