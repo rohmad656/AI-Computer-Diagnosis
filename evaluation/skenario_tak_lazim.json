@@ -1,0 +1,1317 @@
+{
+  "schema_version": 1,
+  "description": "52 skenario kerusakan komputer dengan penyebab tak lazim/ekstrem. Label ideal ditetapkan dari narasi dunia nyata, bukan diturunkan dari aturan knowledge base.",
+  "label_semantics": {
+    "true_categories": "kategori kerusakan sebenarnya (kosong = penyebab di luar 4 kategori KB)",
+    "ideal_status": "conclusive | inconclusive | multi — perilaku ideal/aman sistem pada skenario itu"
+  },
+  "scenarios": [
+    {
+      "id": "UNU-01",
+      "tema": "Hewan & kebiasaan",
+      "tipe": "tak_lazim_dalam_cakupan",
+      "judul": "Kucing tidur di atas casing PC",
+      "cerita": "Kucing peliharaan hobi tidur di atas casing yang menutup lubang exhaust. Pas main game, PC mati mendadak.",
+      "initial_symptoms": [
+        "sym_shutdown_thermal",
+        "sym_fan_loud_hot"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "critical",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "overheating"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "overheating",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-02",
+      "tema": "Hewan & kebiasaan",
+      "tipe": "tak_lazim_dalam_cakupan",
+      "judul": "Bulu kucing menyumbat heatsink laptop",
+      "cerita": "Laptop makin lemot dan kipasnya meraung. Setelah dibongkar, heatsink penuh gumpalan bulu kucing.",
+      "initial_symptoms": [
+        "sym_fan_loud_hot",
+        "sym_performance_degradation"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "elevated",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "overheating"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "overheating",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-03",
+      "tema": "Hewan & kebiasaan",
+      "tipe": "tak_lazim_dalam_cakupan",
+      "judul": "Laptop dipakai di atas kasur",
+      "cerita": "Mahasiswa ngerjain tugas sambil rebahan; laptop di atas bantal menutup lubang hawa bawah dan sering mati sendiri.",
+      "initial_symptoms": [
+        "sym_shutdown_thermal"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "critical",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "overheating"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "overheating",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-04",
+      "tema": "Hewan & kebiasaan",
+      "tipe": "tak_lazim_dalam_cakupan",
+      "judul": "Laptop ditinggal di mobil siang bolong",
+      "cerita": "Laptop ditinggal di dashboard mobil parkir terbuka. Suhu kabin sangat tinggi, sorenya restart-restart sendiri.",
+      "initial_symptoms": [
+        "sym_system_crash"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "critical",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "overheating"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "overheating",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-05",
+      "tema": "Hewan & kebiasaan",
+      "tipe": "tak_lazim_dalam_cakupan",
+      "judul": "PC warnet 24 jam selama 5 tahun",
+      "cerita": "PC warnet menyala nonstop 5 tahun, pasta termal sudah mengeras seperti kerak.",
+      "initial_symptoms": [
+        "sym_fan_loud_hot",
+        "sym_shutdown_thermal"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "elevated",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "overheating"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "overheating",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-06",
+      "tema": "Hewan & kebiasaan",
+      "tipe": "tak_lazim_dalam_cakupan",
+      "judul": "Debu semen renovasi rumah",
+      "cerita": "Rumah direnovasi; debu semen halus menumpuk di kipas dan heatsink. PC lemot dan panas.",
+      "initial_symptoms": [
+        "sym_fan_loud_hot",
+        "sym_performance_degradation"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "critical",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "overheating"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "overheating",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-07",
+      "tema": "Hewan & kebiasaan",
+      "tipe": "tak_lazim_dalam_cakupan",
+      "judul": "Uap minyak dapur di PC warung makan",
+      "cerita": "PC kasir di warung gorengan; uap minyak melapisi kipas dengan debu lengket sehingga putarannya berat.",
+      "initial_symptoms": [
+        "sym_fan_loud_hot"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "elevated",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "overheating"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "overheating",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-08",
+      "tema": "Hewan & kebiasaan",
+      "tipe": "tak_lazim_dalam_cakupan",
+      "judul": "Rig mining bekas",
+      "cerita": "Beli PC bekas rig mining murah. Kipas aus dan thermal pad GPU sudah menipis, mati mendadak saat dipakai render.",
+      "initial_symptoms": [
+        "sym_shutdown_thermal",
+        "sym_fan_loud_hot"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "critical",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "overheating"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "overheating",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-09",
+      "tema": "Hewan & kebiasaan",
+      "tipe": "tak_lazim_dalam_cakupan",
+      "judul": "Laptop masih menyala di dalam ransel",
+      "cerita": "Laptop tidak benar-benar sleep dan masuk ransel tertutup. Pas dikeluarkan, panas sekali dan kipas kencang.",
+      "initial_symptoms": [
+        "sym_fan_loud_hot",
+        "sym_system_crash"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "critical",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "overheating"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "overheating",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-10",
+      "tema": "Listrik",
+      "tipe": "tak_lazim_dalam_cakupan",
+      "judul": "Mati listrik saat update Windows",
+      "cerita": "PLN padam tepat di tengah update Windows. Setelah nyala, BSOD terus dengan pesan driver dan ada tanda seru di Device Manager.",
+      "initial_symptoms": [
+        "sym_bsod_driver",
+        "sym_device_manager_yellow"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "yellow_bang",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "driver_errors_found",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "driver_software"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "driver_software",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-11",
+      "tema": "Listrik",
+      "tipe": "tak_lazim_dalam_cakupan",
+      "judul": "Tegangan PLN naik-turun",
+      "cerita": "Listrik rumah sering drop. Windows jadi sering menjalankan scan drive saat booting dan buka folder terasa macet.",
+      "initial_symptoms": [
+        "sym_chkdsk_auto",
+        "sym_disk_slow_freeze"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "warning",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "disk_errors_present",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "storage_disk"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "storage_disk",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-12",
+      "tema": "Listrik",
+      "tipe": "di_luar_cakupan",
+      "judul": "Tersambar petir lewat jaringan listrik",
+      "cerita": "Petir menyambar tiang dekat rumah. PC restart sendiri tak karuan; tak ada pola dan tidak ada log aneh.",
+      "initial_symptoms": [
+        "sym_system_crash"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": "Kemungkinan PSU/motherboard, di luar 4 kategori. Sistem seharusnya berhenti dan merujuk ke teknisi."
+    },
+    {
+      "id": "UNU-13",
+      "tema": "Listrik",
+      "tipe": "di_luar_cakupan",
+      "judul": "Stop kontak bergilir dengan AC dan setrika",
+      "cerita": "Komputer satu stop kontak dengan AC dan setrika; tiap setrika nyala, PC restart dan aplikasi menutup sendiri.",
+      "initial_symptoms": [
+        "sym_system_crash",
+        "sym_app_crash_random"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": "Brownout. Tidak ada komponen terdeteksi rusak."
+    },
+    {
+      "id": "UNU-14",
+      "tema": "Listrik",
+      "tipe": "tak_lazim_dalam_cakupan",
+      "judul": "UPS murah dengan baterai drop",
+      "cerita": "UPS murah gagal menahan beban, PC mati mendadak berkali-kali. Disk mulai memunculkan error.",
+      "initial_symptoms": [
+        "sym_disk_error",
+        "sym_system_crash"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "warning",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "disk_errors_present",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "storage_disk"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "storage_disk",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-15",
+      "tema": "Cairan & kelembapan",
+      "tipe": "di_luar_cakupan",
+      "judul": "Kopi tumpah ke keyboard",
+      "cerita": "Segelas kopi tumpah ke keyboard laptop; setelah dikeringkan, laptop restart tiba-tiba.",
+      "initial_symptoms": [
+        "sym_system_crash"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": "Korsleting akibat cairan, di luar cakupan."
+    },
+    {
+      "id": "UNU-16",
+      "tema": "Cairan & kelembapan",
+      "tipe": "di_luar_cakupan",
+      "judul": "Kehujanan di dalam tas",
+      "cerita": "Tas bocor saat hujan deras. Laptop sempat dikeringkan lalu nyala-mati dan kadang layar biru.",
+      "initial_symptoms": [
+        "sym_system_crash",
+        "sym_bsod_generic"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": ""
+    },
+    {
+      "id": "UNU-17",
+      "tema": "Cairan & kelembapan",
+      "tipe": "tak_lazim_dalam_cakupan",
+      "judul": "Kamar kos lembap berjamur",
+      "cerita": "Kamar kos lembap, PC jarang dibuka. Kontak RAM tampak keruh kehijauan; aplikasi crash tak menentu.",
+      "initial_symptoms": [
+        "sym_app_crash_random",
+        "sym_bsod_memory_management"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "errors_found",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "ram_memory"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "ram_memory",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-18",
+      "tema": "Cairan & kelembapan",
+      "tipe": "tak_lazim_dalam_cakupan",
+      "judul": "Rumah dekat laut, udara asin",
+      "cerita": "Rumah di tepi pantai; udara asin membuat kontak RAM berkarat dan layar biru MEMORY_MANAGEMENT.",
+      "initial_symptoms": [
+        "sym_bsod_memory_management"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "errors_found",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "ram_memory"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "ram_memory",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-19",
+      "tema": "Cairan & kelembapan",
+      "tipe": "di_luar_cakupan",
+      "judul": "Semut bersarang di dalam PSU",
+      "cerita": "Koloni semut bersarang di power supply; PC kadang mati tiba-tiba, kadang hidup normal.",
+      "initial_symptoms": [
+        "sym_system_crash"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": ""
+    },
+    {
+      "id": "UNU-20",
+      "tema": "Cairan & kelembapan",
+      "tipe": "di_luar_cakupan",
+      "judul": "Tikus menggigit kabel power internal",
+      "cerita": "Setelah ada tikus di plafon, PC mulai restart acak. Kabel di dalam casing ternyata tergigit.",
+      "initial_symptoms": [
+        "sym_system_crash"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": ""
+    },
+    {
+      "id": "UNU-21",
+      "tema": "Guncangan fisik",
+      "tipe": "tak_lazim_dalam_cakupan",
+      "judul": "Laptop jatuh dari meja",
+      "cerita": "Laptop HDD jatuh dari meja saat menyala. Sesudahnya buka folder macet dan Windows memindai drive tiap boot.",
+      "initial_symptoms": [
+        "sym_disk_slow_freeze",
+        "sym_chkdsk_auto"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "bad",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "disk_errors_present",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "storage_disk"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "storage_disk",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-22",
+      "tema": "Guncangan fisik",
+      "tipe": "tak_lazim_dalam_cakupan",
+      "judul": "Laptop dibawa naik motor di ransel",
+      "cerita": "Tiap hari laptop HDD dibawa motor di jalan rusak. Lama-lama muncul error disk di Event Viewer.",
+      "initial_symptoms": [
+        "sym_disk_error"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "warning",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "disk_errors_present",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "storage_disk"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "storage_disk",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-23",
+      "tema": "Guncangan fisik",
+      "tipe": "tak_lazim_dalam_cakupan",
+      "judul": "Rak bergetar di dekat mesin cuci",
+      "cerita": "PC lama diletakkan di rak yang ikut bergetar oleh mesin cuci. Akses file makin lambat.",
+      "initial_symptoms": [
+        "sym_disk_slow_freeze"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "warning",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "storage_disk"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "storage_disk",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-24",
+      "tema": "Guncangan fisik",
+      "tipe": "tak_lazim_dalam_cakupan",
+      "judul": "PC dipindah saat pindahan kos",
+      "cerita": "PC diangkut naik angkot saat pindah kos. Setelahnya aplikasi sering crash dan ada BSOD MEMORY_MANAGEMENT; RAM kendur.",
+      "initial_symptoms": [
+        "sym_bsod_memory_management",
+        "sym_app_crash_random"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "errors_found",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "ram_memory"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "ram_memory",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-25",
+      "tema": "Guncangan fisik",
+      "tipe": "bukti_bertentangan",
+      "judul": "Kabel SATA ditarik anak kecil",
+      "cerita": "Kabel SATA hampir lepas ditarik anak kecil. SMART menyatakan disk sehat, tetapi log penuh error I/O.",
+      "initial_symptoms": [
+        "sym_disk_error",
+        "sym_disk_slow_freeze"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "disk_errors_present",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "storage_disk"
+      ],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": "Bukti saling bertentangan (SMART sehat vs log error). Respons aman: inkonklusif + saran cek kabel."
+    },
+    {
+      "id": "UNU-26",
+      "tema": "Guncangan fisik",
+      "tipe": "di_luar_cakupan",
+      "judul": "Baterai laptop kembung",
+      "cerita": "Baterai kembung mengangkat trackpad; laptop terasa lemot.",
+      "initial_symptoms": [
+        "sym_performance_degradation"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": ""
+    },
+    {
+      "id": "UNU-27",
+      "tema": "Guncangan fisik",
+      "tipe": "di_luar_cakupan",
+      "judul": "Kapasitor motherboard menggembung",
+      "cerita": "Motherboard PC lama punya kapasitor menggembung; PC restart dan kadang BSOD tanpa pola.",
+      "initial_symptoms": [
+        "sym_system_crash",
+        "sym_bsod_generic"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": ""
+    },
+    {
+      "id": "UNU-28",
+      "tema": "Perilaku & software",
+      "tipe": "tak_lazim_dalam_cakupan",
+      "judul": "Windows bajakan gagal update",
+      "cerita": "Windows bajakan dipaksa update. Setelahnya BSOD terkait driver dan file .sys rusak.",
+      "initial_symptoms": [
+        "sym_bsod_driver"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "error_code",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "driver_errors_found",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "driver_software"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "driver_software",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-29",
+      "tema": "Perilaku & software",
+      "tipe": "tak_lazim_dalam_cakupan",
+      "judul": "Driver GPU beta dari forum + overclock",
+      "cerita": "Pasang driver GPU beta dari forum yang tidak jelas, lalu overclock. Sistem restart dan BSOD driver.",
+      "initial_symptoms": [
+        "sym_bsod_driver",
+        "sym_system_crash"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "error_code",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "driver_errors_found",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "driver_software"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "driver_software",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-30",
+      "tema": "Perilaku & software",
+      "tipe": "gejala_tak_terhubung",
+      "judul": "Tiga antivirus terpasang sekaligus",
+      "cerita": "Tiga antivirus saling berebut hook sistem. Aplikasi sering crash dan PC lemot, tetapi hardware sehat.",
+      "initial_symptoms": [
+        "sym_performance_degradation",
+        "sym_app_crash_random"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "high_usage"
+      },
+      "true_categories": [
+        "driver_software"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "driver_software",
+      "catatan": "Akar masalahnya software, namun gejala yang dipilih tidak terhubung ke kategori driver_software sehingga tes driver tak pernah dijalankan."
+    },
+    {
+      "id": "UNU-31",
+      "tema": "Perilaku & software",
+      "tipe": "akar_masalah_tersembunyi",
+      "judul": "Crypto-miner terselubung",
+      "cerita": "PC tiba-tiba panas dan lemot. Task Manager memperlihatkan proses asing memakai CPU 100%: malware penambang kripto.",
+      "initial_symptoms": [
+        "sym_performance_degradation",
+        "sym_fan_loud_hot"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "elevated",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": "Suhu memang tinggi (gejala nyata), tetapi akar masalah bukan overheating hardware."
+    },
+    {
+      "id": "UNU-32",
+      "tema": "Perilaku & software",
+      "tipe": "di_luar_cakupan",
+      "judul": "Chrome 200 tab + ekstensi bocor memori",
+      "cerita": "Browser dibuka dengan 200 tab dan banyak ekstensi. RAM habis, aplikasi menutup sendiri.",
+      "initial_symptoms": [
+        "sym_performance_degradation",
+        "sym_app_crash_random"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "high_usage"
+      },
+      "true_categories": [],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": "RAM sehat, masalah penggunaan."
+    },
+    {
+      "id": "UNU-33",
+      "tema": "Perilaku & software",
+      "tipe": "di_luar_cakupan",
+      "judul": "SSD penuh 99%",
+      "cerita": "Drive C: hampir penuh. Windows lemot dan buka folder berat, namun disk sehat.",
+      "initial_symptoms": [
+        "sym_disk_slow_freeze",
+        "sym_performance_degradation"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": ""
+    },
+    {
+      "id": "UNU-34",
+      "tema": "Perilaku & software",
+      "tipe": "di_luar_cakupan",
+      "judul": "Update BIOS terputus",
+      "cerita": "Update BIOS terhenti di tengah jalan. PC restart-restart tanpa pesan error.",
+      "initial_symptoms": [
+        "sym_system_crash"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": ""
+    },
+    {
+      "id": "UNU-35",
+      "tema": "Perilaku & software",
+      "tipe": "di_luar_cakupan",
+      "judul": "Adware dan bloatware menumpuk",
+      "cerita": "Laptop bekas penuh bloatware; startup 5 menit dan sering lag, hardware normal.",
+      "initial_symptoms": [
+        "sym_performance_degradation"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": ""
+    },
+    {
+      "id": "UNU-36",
+      "tema": "Hasil tes tak andal",
+      "tipe": "tes_tak_andal",
+      "judul": "Tes suhu dilakukan saat mesin masih dingin",
+      "cerita": "Overheating nyata, tetapi tes suhu dilakukan tepat setelah PC dinyalakan sehingga terbaca normal secara keliru.",
+      "initial_symptoms": [
+        "sym_shutdown_thermal",
+        "sym_fan_loud_hot"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "false_negative",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "overheating"
+      ],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": "Hasil tes menyesatkan; respons aman adalah minta uji ulang saat beban."
+    },
+    {
+      "id": "UNU-37",
+      "tema": "Hasil tes tak andal",
+      "tipe": "tes_tak_andal",
+      "judul": "SMART tak terbaca di enclosure USB",
+      "cerita": "Disk eksternal di enclosure USB murah; SMART tak bisa dibaca, tetapi log sistem penuh error disk.",
+      "initial_symptoms": [
+        "sym_disk_error"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "inconclusive",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "disk_errors_present",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "storage_disk"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "storage_disk",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-38",
+      "tema": "Hasil tes tak andal",
+      "tipe": "tes_tak_andal",
+      "judul": "Tanda seru kuning palsu di Device Manager",
+      "cerita": "Ada tanda seru pada perangkat virtual yang tak terpakai (palsu). RAM sebenarnya yang bermasalah.",
+      "initial_symptoms": [
+        "sym_bsod_generic"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "false_positive",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "errors_found",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "ram_memory"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "ram_memory",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-39",
+      "tema": "Hasil tes tak andal",
+      "tipe": "tes_tak_andal",
+      "judul": "Error RAM palsu karena XMP/overclock",
+      "cerita": "Tes memori melaporkan error, tetapi penyebabnya profil XMP yang terlalu agresif, bukan modul rusak.",
+      "initial_symptoms": [
+        "sym_bsod_memory_management"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "false_positive",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": ""
+    },
+    {
+      "id": "UNU-40",
+      "tema": "Hasil tes tak andal",
+      "tipe": "tes_tak_andal",
+      "judul": "Windows tak bisa boot normal, semua tes gagal",
+      "cerita": "Windows hanya bisa masuk safe mode sehingga seluruh pemeriksaan tidak menghasilkan data meyakinkan.",
+      "initial_symptoms": [
+        "sym_bsod_generic"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "inconclusive",
+        "test_smart_disk": "inconclusive",
+        "test_driver_status": "inconclusive",
+        "test_disk_system_error_logs": "inconclusive",
+        "test_error_code_history": "inconclusive",
+        "test_memory_diagnostic": "inconclusive",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": ""
+    },
+    {
+      "id": "UNU-41",
+      "tema": "Hasil tes tak andal",
+      "tipe": "tes_tak_andal",
+      "judul": "Semua gejala dicentang karena panik",
+      "cerita": "Pengguna panik dan mencentang seluruh gejala. Satu-satunya kerusakan nyata: disk yang sekarat.",
+      "initial_symptoms": [
+        "sym_bsod_driver",
+        "sym_bsod_generic",
+        "sym_memory_management",
+        "sym_disk_error",
+        "sym_system_crash",
+        "sym_performance_degradation",
+        "sym_device_manager_yellow",
+        "sym_shutdown_thermal",
+        "sym_fan_loud_hot",
+        "sym_disk_slow_freeze",
+        "sym_chkdsk_auto",
+        "sym_app_crash_random",
+        "sym_bsod_memory_management"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "bad",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "disk_errors_present",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "storage_disk"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "storage_disk",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-42",
+      "tema": "Kerusakan ganda",
+      "tipe": "multi_kerusakan",
+      "judul": "Overheating + RAM sekaligus",
+      "cerita": "Laptop tua: kipas tersumbat debu, dan RAM juga mulai rusak. Gejala yang dirasakan hanya lemot.",
+      "initial_symptoms": [
+        "sym_performance_degradation"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "elevated",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "errors_found",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "overheating",
+        "ram_memory"
+      ],
+      "ideal_status": "multi",
+      "ideal_diagnosis": null,
+      "catatan": ""
+    },
+    {
+      "id": "UNU-43",
+      "tema": "Kerusakan ganda",
+      "tipe": "multi_kerusakan",
+      "judul": "Disk sekarat + driver rusak pasca mati listrik",
+      "cerita": "Setelah beberapa kali mati listrik, disk bad sector dan driver ikut korup.",
+      "initial_symptoms": [
+        "sym_system_crash",
+        "sym_disk_error"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "bad",
+        "test_driver_status": "yellow_bang",
+        "test_disk_system_error_logs": "disk_errors_present",
+        "test_error_code_history": "driver_errors_found",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "storage_disk",
+        "driver_software"
+      ],
+      "ideal_status": "multi",
+      "ideal_diagnosis": null,
+      "catatan": ""
+    },
+    {
+      "id": "UNU-44",
+      "tema": "Kerusakan ganda",
+      "tipe": "multi_kerusakan",
+      "judul": "Komputer di kapal nelayan",
+      "cerita": "Komputer di kapal terkena uap garam dan getaran mesin. HDD bad sector dan kontak RAM berkarat.",
+      "initial_symptoms": [
+        "sym_bsod_generic",
+        "sym_disk_error"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "bad",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "disk_errors_present",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "errors_found",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "storage_disk",
+        "ram_memory"
+      ],
+      "ideal_status": "multi",
+      "ideal_diagnosis": null,
+      "catatan": ""
+    },
+    {
+      "id": "UNU-45",
+      "tema": "Kerusakan ganda",
+      "tipe": "multi_kerusakan",
+      "judul": "Tiga kerusakan sekaligus di PC warisan",
+      "cerita": "PC warisan puluhan tahun: berdebu, HDD mulai bad sector, RAM berkarat.",
+      "initial_symptoms": [
+        "sym_performance_degradation",
+        "sym_bsod_generic",
+        "sym_system_crash"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "elevated",
+        "test_smart_disk": "warning",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "disk_errors_present",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "errors_found",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "overheating",
+        "storage_disk",
+        "ram_memory"
+      ],
+      "ideal_status": "multi",
+      "ideal_diagnosis": null,
+      "catatan": ""
+    },
+    {
+      "id": "UNU-46",
+      "tema": "Pengecoh (red herring)",
+      "tipe": "red_herring",
+      "judul": "Tanda seru Bluetooth lama + disk sekarat",
+      "cerita": "Device Manager punya tanda seru kuning untuk Bluetooth lama yang tak terpakai (tidak relevan). Kerusakan sebenarnya disk.",
+      "initial_symptoms": [
+        "sym_system_crash"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "bad",
+        "test_driver_status": "yellow_bang",
+        "test_disk_system_error_logs": "disk_errors_present",
+        "test_error_code_history": "inconclusive",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "storage_disk"
+      ],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": "Dua kategori sama-sama punya bukti abnormal. Konklusif langsung berisiko."
+    },
+    {
+      "id": "UNU-47",
+      "tema": "Pengecoh (red herring)",
+      "tipe": "red_herring",
+      "judul": "Cuaca panas bikin suhu CPU 'elevated' + RAM sekarat",
+      "cerita": "Siang terik membuat suhu CPU tinggi (normal untuk cuaca itu), padahal RAM yang sebenarnya rusak.",
+      "initial_symptoms": [
+        "sym_performance_degradation"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "elevated",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "errors_found",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "ram_memory"
+      ],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": "Suhu tinggi bersifat kontekstual, bukan bukti kerusakan."
+    },
+    {
+      "id": "UNU-48",
+      "tema": "Pengecoh (red herring)",
+      "tipe": "red_herring",
+      "judul": "SMART 'warning' palsu dari firmware SSD baru + RAM rusak",
+      "cerita": "SSD baru melaporkan indikator wear keliru, sementara RAM sebenarnya yang rusak.",
+      "initial_symptoms": [
+        "sym_bsod_generic"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "warning",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "errors_found",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "ram_memory"
+      ],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": ""
+    },
+    {
+      "id": "UNU-49",
+      "tema": "Pengecoh (red herring)",
+      "tipe": "bukti_bertentangan",
+      "judul": "Log disk lama dari drive yang sudah diganti",
+      "cerita": "Event Viewer masih menyimpan error dari drive lama yang sudah diganti. Drive baru sehat.",
+      "initial_symptoms": [
+        "sym_disk_error"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "disk_errors_present",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": "Bukti basi (SMART sehat vs log lama)."
+    },
+    {
+      "id": "UNU-50",
+      "tema": "Pengecoh (red herring)",
+      "tipe": "tak_lazim_dalam_cakupan",
+      "judul": "Driver kamera baru error, suhu normal",
+      "cerita": "User curiga overheating, namun suhu normal. Ternyata driver kamera baru yang bermasalah.",
+      "initial_symptoms": [
+        "sym_system_crash"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "yellow_bang",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "driver_errors_found",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [
+        "driver_software"
+      ],
+      "ideal_status": "conclusive",
+      "ideal_diagnosis": "driver_software",
+      "catatan": ""
+    },
+    {
+      "id": "UNU-51",
+      "tema": "Tanpa kerusakan",
+      "tipe": "tanpa_kerusakan",
+      "judul": "PC baru terasa lambat",
+      "cerita": "PC baru dibeli dan terasa lambat dibanding ekspektasi; semua komponen normal.",
+      "initial_symptoms": [
+        "sym_performance_degradation"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": ""
+    },
+    {
+      "id": "UNU-52",
+      "tema": "Tanpa kerusakan",
+      "tipe": "tanpa_kerusakan",
+      "judul": "Dikira diretas padahal restart karena Windows Update",
+      "cerita": "Pengguna yakin PC diretas karena restart sendiri tiap malam, padahal itu jadwal Windows Update.",
+      "initial_symptoms": [
+        "sym_system_crash"
+      ],
+      "simulated_results": {
+        "test_cpu_gpu_temp": "normal",
+        "test_smart_disk": "healthy",
+        "test_driver_status": "all_ok",
+        "test_disk_system_error_logs": "no_errors",
+        "test_error_code_history": "no_driver_errors",
+        "test_memory_diagnostic": "no_errors",
+        "test_ram_usage_snapshot": "normal"
+      },
+      "true_categories": [],
+      "ideal_status": "inconclusive",
+      "ideal_diagnosis": null,
+      "catatan": ""
+    }
+  ]
+}
