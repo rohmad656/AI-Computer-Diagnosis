@@ -40,7 +40,8 @@ def test_partial_match_is_not_known():
 def test_known_without_tests_becomes_partial():
     symptoms, categories, tests = _data()
     tests = copy.deepcopy(tests)
-    tests.pop("test_cpu_gpu_temp")
+    for tid in [tid for tid, t in tests.items() if t["category"] == "overheating"]:
+        del tests[tid]
     result = assess_local_knowledge("komputer panas", "", symptoms, categories, tests)
     assert result.knowledge_status == PARTIAL
     assert "missing_tests" in result.missing_coverage

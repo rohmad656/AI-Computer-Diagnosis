@@ -9,7 +9,12 @@
       "initial_symptoms": ["sym_shutdown_thermal", "sym_fan_loud_hot"],
       "simulated_test_results": {
         "test_cpu_gpu_temp": "critical",
-        "test_ram_usage_snapshot": "normal"
+        "test_ram_usage_snapshot": "normal",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_diagnosis": "overheating",
       "expected_status": "conclusive"
@@ -21,7 +26,12 @@
       "initial_symptoms": ["sym_bsod_driver"],
       "simulated_test_results": {
         "test_driver_status": "yellow_bang",
-        "test_ram_usage_snapshot": "normal"
+        "test_ram_usage_snapshot": "normal",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_diagnosis": "driver_software",
       "expected_status": "conclusive"
@@ -33,7 +43,12 @@
       "initial_symptoms": ["sym_disk_slow_freeze", "sym_chkdsk_auto"],
       "simulated_test_results": {
         "test_smart_disk": "warning",
-        "test_ram_usage_snapshot": "normal"
+        "test_ram_usage_snapshot": "normal",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_diagnosis": "storage_disk",
       "expected_status": "conclusive"
@@ -45,7 +60,12 @@
       "initial_symptoms": ["sym_bsod_memory_management", "sym_app_crash_random"],
       "simulated_test_results": {
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "high_usage"
+        "test_ram_usage_snapshot": "high_usage",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_diagnosis": "ram_memory",
       "expected_status": "conclusive"
@@ -57,7 +77,12 @@
       "initial_symptoms": ["sym_shutdown_thermal"],
       "simulated_test_results": {
         "test_cpu_gpu_temp": "normal",
-        "test_ram_usage_snapshot": "normal"
+        "test_ram_usage_snapshot": "normal",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_diagnosis": null,
       "expected_status": "inconclusive"

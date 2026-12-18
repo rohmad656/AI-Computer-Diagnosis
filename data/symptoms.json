@@ -124,6 +124,78 @@
       "name": "Layar biru (BSOD) dengan pesan MEMORY_MANAGEMENT",
       "description": "Windows mendeteksi kegagalan alokasi atau kerusakan struktur data di RAM.",
       "related_categories": ["ram_memory"]
+    },
+    {
+      "id": "sym_thermal_throttle",
+      "name": "Penurunan performa karena thermal throttling",
+      "description": "Komputer menurunkan kecepatan prosesor untuk mencegah overheating.",
+      "related_categories": ["overheating"]
+    },
+    {
+      "id": "sym_gpu_artifact",
+      "name": "Artifact (garis/warna aneh) pada layar saat render",
+      "description": "Gambar layar berpecahan atau muncul garis-warna aneh saat menjalankan aplikasi grafis.",
+      "related_categories": ["overheating", "driver_software"]
+    },
+    {
+      "id": "sym_driver_update_failed",
+      "name": "Pembaruan driver gagal atau rollback",
+      "description": "Installasi driver baru gagal dan sistem memaksa kembali ke versi lama.",
+      "related_categories": ["driver_software"]
+    },
+    {
+      "id": "sym_device_disabled",
+      "name": "Perangkat dinonaktifkan (Error Code 10 / 28)",
+      "description": "Device Manager menandai perangkat keras sebagai disabled dengan kode error.",
+      "related_categories": ["driver_software"]
+    },
+    {
+      "id": "sym_bsod_system_service",
+      "name": "BSOD SYSTEM_SERVICE_EXCEPTION",
+      "description": "Layar biru dengan kode error SYSTEM_SERVICE_EXCEPTION, biasanya file driver .sys.",
+      "related_categories": ["driver_software"]
+    },
+    {
+      "id": "sym_os_update_failed",
+      "name": "Update Windows gagal atau loop pemulihan",
+      "description": "Windows Update terhenti atau sistem masuk loop restore setelah pembaruan.",
+      "related_categories": ["driver_software"]
+    },
+    {
+      "id": "sym_disk_clicking_sound",
+      "name": "Suara klik berulang dari hardisk",
+      "description": "HDD mengeluarkan suara klik mekanis berulang kali.",
+      "related_categories": ["storage_disk"]
+    },
+    {
+      "id": "sym_smart_warning",
+      "name": "Peringatan S.M.A.R.T. (sektor dialokasi ulang)",
+      "description": "Tool S.M.A.R.T. melaporkan warning atau reallocated sector count naik.",
+      "related_categories": ["storage_disk"]
+    },
+    {
+      "id": "sym_file_corrupt",
+      "name": "File tiba-tiba rusak atau tidak bisa dibuka",
+      "description": "File yang sebelumnya dapat dibuka tiba-tiba corrupt atau read error.",
+      "related_categories": ["storage_disk"]
+    },
+    {
+      "id": "sym_ram_detected_less",
+      "name": "Kapasitas RAM terdeteksi lebih kecil",
+      "description": "BIOS atau Windows mendeteksi kapasitas RAM lebih kecil dari yang terpasang.",
+      "related_categories": ["ram_memory"]
+    },
+    {
+      "id": "sym_bsod_page_fault",
+      "name": "BSOD PAGE_FAULT_IN_NONPAGED_AREA",
+      "description": "Layar biru dengan kode PAGE_FAULT_IN_NONPAGED_AREA, akses memori area non-paged gagal.",
+      "related_categories": ["ram_memory", "storage_disk"]
+    },
+    {
+      "id": "sym_memtest_error",
+      "name": "MemTest86 melaporkan error bit",
+      "description": "Tes memori standalone menemukan error pada modul RAM tertentu.",
+      "related_categories": ["ram_memory"]
     }
   ]
 }
