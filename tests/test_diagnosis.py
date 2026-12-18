@@ -431,12 +431,17 @@ def test_uncertain_outcome_allows_further_tests() -> None:
 def test_uncertain_outcome_leaves_result_inconclusive() -> None:
     """Tanpa evidence yang cukup, hasil akhir tetap inconclusive."""
     state = initialize_diagnosis(["sym_shutdown_thermal"])
-    state = apply_test_result(state, "test_cpu_gpu_temp", "inconclusive")
+    for tid in ("test_cpu_gpu_temp", "test_gpu_temperature", "test_thermal_throttling"):
+        state = apply_test_result(state, tid, "inconclusive")
 
     result = evaluate_diagnosis(state)
     assert result["status"] == "inconclusive"
     assert result["diagnosed_category"] is None
-    assert result["neutral_evidence"] == [("test_cpu_gpu_temp", "inconclusive")]
+    assert set(result["neutral_evidence"]) == {
+        ("test_cpu_gpu_temp", "inconclusive"),
+        ("test_gpu_temperature", "inconclusive"),
+        ("test_thermal_throttling", "inconclusive"),
+    }
 
 
 # ------------------------------------------------------------------
@@ -519,7 +524,7 @@ def test_continues_if_tests_available() -> None:
     assert len(get_pending_tests(state)) > 0
     next_test = get_next_recommended_test(state)
     assert next_test is not None
-    assert next_test["id"] == "test_error_code_history"
+    assert next_test["id"] == "test_driver_version_check"
 
 
 def test_no_test_repetition() -> None:
@@ -533,8 +538,8 @@ def test_no_test_repetition() -> None:
 def test_stops_inconclusive_no_tests_left() -> None:
     """System stops inconclusive when no relevant tests remain."""
     state = initialize_diagnosis(["sym_device_manager_yellow"])
-    state = apply_test_result(state, "test_driver_status", "inconclusive")
-    state = apply_test_result(state, "test_error_code_history", "inconclusive")
+    for tid in ("test_driver_status", "test_driver_version_check", "test_error_code_history"):
+        state = apply_test_result(state, tid, "inconclusive")
     assert get_pending_tests(state) == []
     result = evaluate_diagnosis(state)
     assert result["status"] == "inconclusive"
@@ -545,8 +550,9 @@ def test_ext_drv_045_no_early_stop() -> None:
     """EXT_DRV_045 no longer stops prematurely with misleading evidence."""
     state = initialize_diagnosis(["sym_device_manager_yellow"])
     state = apply_test_result(state, "test_driver_status", "false_positive")
+    state = apply_test_result(state, "test_driver_version_check", "inconclusive")
     state = apply_test_result(state, "test_error_code_history", "inconclusive")
-    assert len(state.performed_tests) == 2
+    assert len(state.performed_tests) == 3
     result = evaluate_diagnosis(state)
     assert result["status"] == "inconclusive"
     assert result["diagnosed_category"] is None

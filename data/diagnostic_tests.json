@@ -271,6 +271,146 @@
           "contradicts": ["memory_issue_confirmed"]
         }
       }
+    },
+    {
+      "id": "test_gpu_temperature",
+      "name": "Cek suhu GPU dedicated",
+      "category": "overheating",
+      "description": "Memeriksa suhu GPU dedicated menggunakan software monitoring atau BIOS.",
+      "cost": 1,
+      "possible_outcomes": ["normal", "elevated", "critical", "inconclusive"],
+      "outcome_types": {
+        "normal": "normal",
+        "elevated": "abnormal",
+        "critical": "abnormal",
+        "inconclusive": "uncertain"
+      },
+      "evidence_mapping": {
+        "normal": {
+          "supports": [],
+          "contradicts": ["high_temperature_confirmed"]
+        },
+        "elevated": {
+          "supports": ["high_temperature_confirmed"],
+          "contradicts": []
+        },
+        "critical": {
+          "supports": ["high_temperature_confirmed"],
+          "contradicts": []
+        },
+        "inconclusive": {
+          "supports": [],
+          "contradicts": []
+        }
+      }
+    },
+    {
+      "id": "test_thermal_throttling",
+      "name": "Cek thermal throttling",
+      "category": "overheating",
+      "description": "Memeriksa apakah prosesor melakukan thermal throttling melalui tool monitoring.",
+      "cost": 2,
+      "possible_outcomes": ["no_throttling", "throttling_detected", "inconclusive"],
+      "outcome_types": {
+        "no_throttling": "normal",
+        "throttling_detected": "abnormal",
+        "inconclusive": "uncertain"
+      },
+      "evidence_mapping": {
+        "no_throttling": {
+          "supports": [],
+          "contradicts": ["high_temperature_confirmed"]
+        },
+        "throttling_detected": {
+          "supports": ["high_temperature_confirmed"],
+          "contradicts": []
+        },
+        "inconclusive": {
+          "supports": [],
+          "contradicts": []
+        }
+      }
+    },
+    {
+      "id": "test_driver_version_check",
+      "name": "Cek versi driver vs vendor",
+      "category": "driver_software",
+      "description": "Membandingkan versi driver terpasang dengan versi terbaru dari situs produsen.",
+      "cost": 2,
+      "possible_outcomes": ["up_to_date", "outdated", "inconclusive"],
+      "outcome_types": {
+        "up_to_date": "normal",
+        "outdated": "abnormal",
+        "inconclusive": "uncertain"
+      },
+      "evidence_mapping": {
+        "up_to_date": {
+          "supports": [],
+          "contradicts": ["driver_issue_confirmed"]
+        },
+        "outdated": {
+          "supports": ["driver_issue_confirmed"],
+          "contradicts": []
+        },
+        "inconclusive": {
+          "supports": [],
+          "contradicts": []
+        }
+      }
+    },
+    {
+      "id": "test_disk_surface_scan",
+      "name": "Scan permukaan disk (bad sector)",
+      "category": "storage_disk",
+      "description": "Melakukan scan permukaan drive untuk mendetekti bad sector menggunakan chkdsk atau tool vendor.",
+      "cost": 4,
+      "possible_outcomes": ["no_bad_sectors", "bad_sectors_found", "inconclusive"],
+      "outcome_types": {
+        "no_bad_sectors": "normal",
+        "bad_sectors_found": "abnormal",
+        "inconclusive": "uncertain"
+      },
+      "evidence_mapping": {
+        "no_bad_sectors": {
+          "supports": [],
+          "contradicts": ["disk_issue_confirmed"]
+        },
+        "bad_sectors_found": {
+          "supports": ["disk_issue_confirmed"],
+          "contradicts": []
+        },
+        "inconclusive": {
+          "supports": [],
+          "contradicts": []
+        }
+      }
+    },
+    {
+      "id": "test_ram_slot_isolation",
+      "name": "Tes RAM per slot",
+      "category": "ram_memory",
+      "description": "Menulis tes memori satu modul per satu slot untuk mengisolasi modul yang bermasalah.",
+      "cost": 4,
+      "possible_outcomes": ["all_slots_ok", "faulty_slot_found", "inconclusive"],
+      "outcome_types": {
+        "all_slots_ok": "normal",
+        "faulty_slot_found": "abnormal",
+        "inconclusive": "uncertain"
+      },
+      "evidence_mapping": {
+        "all_slots_ok": {
+          "supports": [],
+          "contradicts": ["memory_issue_confirmed"]
+        },
+        "faulty_slot_found": {
+          "supports": ["memory_issue_confirmed"],
+          "contradicts": []
+        },
+        "inconclusive": {
+          "supports": [],
+          "contradicts": []
+        }
+      }
     }
   ]
 }

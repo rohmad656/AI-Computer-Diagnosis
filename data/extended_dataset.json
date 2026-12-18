@@ -25,7 +25,12 @@
       ],
       "simulated_test_results": {
         "test_driver_status": "yellow_bang",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -47,7 +52,12 @@
       ],
       "simulated_test_results": {
         "test_driver_status": "yellow_bang",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -73,7 +83,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -97,7 +112,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "yellow_bang",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -122,7 +142,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "yellow_bang",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -144,7 +169,12 @@
       ],
       "simulated_test_results": {
         "test_driver_status": "yellow_bang",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -166,7 +196,12 @@
       ],
       "simulated_test_results": {
         "test_driver_status": "yellow_bang",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -192,7 +227,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -216,7 +256,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "yellow_bang",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -241,7 +286,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "yellow_bang",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -266,7 +316,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "yellow_bang",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -293,7 +348,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -318,7 +378,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "yellow_bang",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -344,7 +409,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "yellow_bang",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -369,7 +439,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "yellow_bang",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -394,7 +469,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "yellow_bang",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -421,7 +501,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -446,7 +531,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "yellow_bang",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -472,7 +562,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "yellow_bang",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -497,7 +592,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "yellow_bang",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -522,7 +622,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "yellow_bang",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -549,7 +654,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -574,7 +684,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "yellow_bang",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -599,7 +714,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -622,7 +742,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -647,7 +772,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -670,7 +800,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -694,7 +829,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -717,7 +857,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -740,7 +885,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -765,7 +915,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -788,7 +943,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -812,7 +972,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -835,7 +1000,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -858,7 +1028,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -883,7 +1058,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -906,7 +1086,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -931,7 +1116,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "no_driver_errors",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -960,7 +1150,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "no_driver_errors",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -988,7 +1183,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "no_driver_errors",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -1017,7 +1217,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "no_driver_errors",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -1047,7 +1252,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "no_driver_errors",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -1076,7 +1286,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "no_driver_errors",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -1105,7 +1320,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "no_driver_errors",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -1128,7 +1348,12 @@
         "sym_shutdown_thermal"
       ],
       "simulated_test_results": {
-        "test_cpu_gpu_temp": "elevated"
+        "test_cpu_gpu_temp": "elevated",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1149,7 +1374,12 @@
         "sym_fan_loud_hot"
       ],
       "simulated_test_results": {
-        "test_cpu_gpu_temp": "elevated"
+        "test_cpu_gpu_temp": "elevated",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1174,7 +1404,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1199,7 +1434,12 @@
         "test_smart_disk": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1220,7 +1460,12 @@
         "sym_shutdown_thermal"
       ],
       "simulated_test_results": {
-        "test_cpu_gpu_temp": "elevated"
+        "test_cpu_gpu_temp": "elevated",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1241,7 +1486,12 @@
         "sym_fan_loud_hot"
       ],
       "simulated_test_results": {
-        "test_cpu_gpu_temp": "elevated"
+        "test_cpu_gpu_temp": "elevated",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1266,7 +1516,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1291,7 +1546,12 @@
         "test_smart_disk": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1312,7 +1572,12 @@
         "sym_shutdown_thermal"
       ],
       "simulated_test_results": {
-        "test_cpu_gpu_temp": "elevated"
+        "test_cpu_gpu_temp": "elevated",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1336,7 +1601,12 @@
       "simulated_test_results": {
         "test_cpu_gpu_temp": "elevated",
         "test_driver_status": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1360,7 +1630,12 @@
       "simulated_test_results": {
         "test_cpu_gpu_temp": "elevated",
         "test_driver_status": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1386,7 +1661,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1414,7 +1694,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1438,7 +1723,12 @@
       "simulated_test_results": {
         "test_cpu_gpu_temp": "elevated",
         "test_driver_status": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1462,7 +1752,12 @@
       "simulated_test_results": {
         "test_cpu_gpu_temp": "elevated",
         "test_driver_status": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1488,7 +1783,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1516,7 +1816,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1540,7 +1845,12 @@
       "simulated_test_results": {
         "test_cpu_gpu_temp": "elevated",
         "test_driver_status": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1564,7 +1874,12 @@
       "simulated_test_results": {
         "test_cpu_gpu_temp": "elevated",
         "test_driver_status": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1590,7 +1905,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1618,7 +1938,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1642,7 +1967,12 @@
       "simulated_test_results": {
         "test_cpu_gpu_temp": "elevated",
         "test_driver_status": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1666,7 +1996,12 @@
       "simulated_test_results": {
         "test_cpu_gpu_temp": "elevated",
         "test_driver_status": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed"
@@ -1690,7 +2025,12 @@
       "simulated_test_results": {
         "test_cpu_gpu_temp": "inconclusive",
         "test_driver_status": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -1712,7 +2052,12 @@
       "simulated_test_results": {
         "test_cpu_gpu_temp": "inconclusive",
         "test_driver_status": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -1736,7 +2081,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -1762,7 +2112,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -1784,7 +2139,12 @@
       "simulated_test_results": {
         "test_cpu_gpu_temp": "inconclusive",
         "test_driver_status": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -1806,7 +2166,12 @@
       "simulated_test_results": {
         "test_cpu_gpu_temp": "inconclusive",
         "test_driver_status": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -1830,7 +2195,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -1856,7 +2226,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -1878,7 +2253,12 @@
       "simulated_test_results": {
         "test_cpu_gpu_temp": "inconclusive",
         "test_driver_status": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -1900,7 +2280,12 @@
       "simulated_test_results": {
         "test_cpu_gpu_temp": "inconclusive",
         "test_driver_status": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -1924,7 +2309,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -1950,7 +2340,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -1972,7 +2367,12 @@
       "simulated_test_results": {
         "test_cpu_gpu_temp": "inconclusive",
         "test_driver_status": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -1994,7 +2394,12 @@
       "simulated_test_results": {
         "test_cpu_gpu_temp": "inconclusive",
         "test_driver_status": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -2018,7 +2423,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "yellow_bang",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "no_driver_errors"
+        "test_error_code_history": "no_driver_errors",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed",
@@ -2047,7 +2457,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "yellow_bang",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "no_driver_errors"
+        "test_error_code_history": "no_driver_errors",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed",
@@ -2076,7 +2491,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "yellow_bang",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "no_driver_errors"
+        "test_error_code_history": "no_driver_errors",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed",
@@ -2105,7 +2525,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "yellow_bang",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "no_driver_errors"
+        "test_error_code_history": "no_driver_errors",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed",
@@ -2134,7 +2559,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "yellow_bang",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "no_driver_errors"
+        "test_error_code_history": "no_driver_errors",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed",
@@ -2163,7 +2593,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "yellow_bang",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "no_driver_errors"
+        "test_error_code_history": "no_driver_errors",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed",
@@ -2192,7 +2627,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "yellow_bang",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "no_driver_errors"
+        "test_error_code_history": "no_driver_errors",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed",
@@ -2221,7 +2661,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "yellow_bang",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "no_driver_errors"
+        "test_error_code_history": "no_driver_errors",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "high_temperature_confirmed",
@@ -2246,7 +2691,12 @@
       ],
       "simulated_test_results": {
         "test_smart_disk": "warning",
-        "test_disk_system_error_logs": "inconclusive"
+        "test_disk_system_error_logs": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2268,7 +2718,12 @@
       ],
       "simulated_test_results": {
         "test_smart_disk": "warning",
-        "test_disk_system_error_logs": "inconclusive"
+        "test_disk_system_error_logs": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2292,7 +2747,12 @@
         "test_smart_disk": "warning",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2318,7 +2778,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2343,7 +2808,12 @@
         "test_smart_disk": "warning",
         "test_disk_system_error_logs": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2365,7 +2835,12 @@
       ],
       "simulated_test_results": {
         "test_smart_disk": "warning",
-        "test_disk_system_error_logs": "inconclusive"
+        "test_disk_system_error_logs": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2387,7 +2862,12 @@
       ],
       "simulated_test_results": {
         "test_smart_disk": "warning",
-        "test_disk_system_error_logs": "inconclusive"
+        "test_disk_system_error_logs": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2411,7 +2891,12 @@
         "test_smart_disk": "warning",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2437,7 +2922,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2462,7 +2952,12 @@
         "test_smart_disk": "warning",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2487,7 +2982,12 @@
         "test_smart_disk": "warning",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2512,7 +3012,12 @@
         "test_smart_disk": "warning",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2539,7 +3044,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2567,7 +3077,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2592,7 +3107,12 @@
         "test_smart_disk": "warning",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2617,7 +3137,12 @@
         "test_smart_disk": "warning",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2642,7 +3167,12 @@
         "test_smart_disk": "warning",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2669,7 +3199,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2697,7 +3232,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2722,7 +3262,12 @@
         "test_smart_disk": "warning",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2747,7 +3292,12 @@
         "test_smart_disk": "warning",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2772,7 +3322,12 @@
         "test_smart_disk": "warning",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2799,7 +3354,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -2824,7 +3384,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -2847,7 +3412,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -2870,7 +3440,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -2895,7 +3470,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -2921,7 +3501,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -2944,7 +3529,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -2967,7 +3557,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -2990,7 +3585,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -3015,7 +3615,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -3041,7 +3646,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -3064,7 +3674,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -3087,7 +3702,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -3110,7 +3730,12 @@
         "test_smart_disk": "inconclusive",
         "test_driver_status": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -3135,7 +3760,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -3160,7 +3790,12 @@
         "test_disk_system_error_logs": "no_errors",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -3189,7 +3824,12 @@
         "test_disk_system_error_logs": "no_errors",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -3218,7 +3858,12 @@
         "test_disk_system_error_logs": "no_errors",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -3246,7 +3891,12 @@
         "test_disk_system_error_logs": "no_errors",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -3276,7 +3926,12 @@
         "test_disk_system_error_logs": "no_errors",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -3305,7 +3960,12 @@
         "test_disk_system_error_logs": "no_errors",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -3334,7 +3994,12 @@
         "test_disk_system_error_logs": "no_errors",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -3363,7 +4028,12 @@
         "test_disk_system_error_logs": "no_errors",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "disk_issue_confirmed"
@@ -3387,7 +4057,12 @@
       ],
       "simulated_test_results": {
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3409,7 +4084,12 @@
       ],
       "simulated_test_results": {
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3435,7 +4115,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3460,7 +4145,12 @@
         "test_smart_disk": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3482,7 +4172,12 @@
       ],
       "simulated_test_results": {
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3504,7 +4199,12 @@
       ],
       "simulated_test_results": {
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3530,7 +4230,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3555,7 +4260,12 @@
         "test_smart_disk": "inconclusive",
         "test_disk_system_error_logs": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3577,7 +4287,12 @@
       ],
       "simulated_test_results": {
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3602,7 +4317,12 @@
         "test_driver_status": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3627,7 +4347,12 @@
         "test_driver_status": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3654,7 +4379,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3682,7 +4412,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3707,7 +4442,12 @@
         "test_driver_status": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3732,7 +4472,12 @@
         "test_driver_status": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3759,7 +4504,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3787,7 +4537,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3812,7 +4567,12 @@
         "test_driver_status": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3837,7 +4597,12 @@
         "test_driver_status": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3864,7 +4629,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3892,7 +4662,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3917,7 +4692,12 @@
         "test_driver_status": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3942,7 +4722,12 @@
         "test_driver_status": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -3967,7 +4752,12 @@
         "test_driver_status": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -3990,7 +4780,12 @@
         "test_driver_status": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -4015,7 +4810,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -4041,7 +4841,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -4064,7 +4869,12 @@
         "test_driver_status": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -4087,7 +4897,12 @@
         "test_driver_status": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -4112,7 +4927,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -4138,7 +4958,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -4161,7 +4986,12 @@
         "test_driver_status": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -4184,7 +5014,12 @@
         "test_driver_status": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -4209,7 +5044,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -4235,7 +5075,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -4258,7 +5103,12 @@
         "test_driver_status": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -4281,7 +5131,12 @@
         "test_driver_status": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "inconclusive",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [],
@@ -4306,7 +5161,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "false_negative"
+        "test_ram_usage_snapshot": "false_negative",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -4335,7 +5195,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "false_negative"
+        "test_ram_usage_snapshot": "false_negative",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -4364,7 +5229,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "false_negative"
+        "test_ram_usage_snapshot": "false_negative",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -4393,7 +5263,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "false_negative"
+        "test_ram_usage_snapshot": "false_negative",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -4422,7 +5297,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "false_negative"
+        "test_ram_usage_snapshot": "false_negative",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -4451,7 +5331,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "false_negative"
+        "test_ram_usage_snapshot": "false_negative",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -4480,7 +5365,12 @@
         "test_disk_system_error_logs": "inconclusive",
         "test_error_code_history": "inconclusive",
         "test_memory_diagnostic": "errors_found",
-        "test_ram_usage_snapshot": "false_negative"
+        "test_ram_usage_snapshot": "false_negative",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "memory_issue_confirmed"
@@ -4504,7 +5394,12 @@
       ],
       "simulated_test_results": {
         "test_driver_status": "false_positive",
-        "test_error_code_history": "inconclusive"
+        "test_error_code_history": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [
         "driver_issue_confirmed"
@@ -4526,7 +5421,12 @@
       ],
       "simulated_test_results": {
         "test_memory_diagnostic": "false_negative",
-        "test_ram_usage_snapshot": "inconclusive"
+        "test_ram_usage_snapshot": "inconclusive",
+        "test_gpu_temperature": "inconclusive",
+        "test_thermal_throttling": "inconclusive",
+        "test_driver_version_check": "inconclusive",
+        "test_disk_surface_scan": "inconclusive",
+        "test_ram_slot_isolation": "inconclusive"
       },
       "expected_supporting_evidence": [],
       "expected_contradicting_evidence": [

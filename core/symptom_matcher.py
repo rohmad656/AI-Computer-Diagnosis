@@ -34,7 +34,7 @@ BSOD_MAP: dict[str, dict[str, Any]] = {
         ),
     },
     "SYSTEM_SERVICE_EXCEPTION": {
-        "candidate_symptoms": ["sym_bsod_driver"],
+        "candidate_symptoms": ["sym_bsod_driver", "sym_bsod_system_service"],
         "candidate_categories": ["driver_software"],
         "explanation": (
             "Kesalahan pada layanan sistem Windows. Paling sering disebabkan "
@@ -58,7 +58,7 @@ BSOD_MAP: dict[str, dict[str, Any]] = {
         ),
     },
     "PAGE_FAULT_IN_NONPAGED_AREA": {
-        "candidate_symptoms": ["sym_bsod_memory_management", "sym_app_crash_random"],
+        "candidate_symptoms": ["sym_bsod_memory_management", "sym_app_crash_random", "sym_bsod_page_fault"],
         "candidate_categories": ["ram_memory", "storage_disk"],
         "explanation": (
             "Kesalahan akses memori pada area non-paged. Dapat disebabkan modul RAM bermasalah "
@@ -276,6 +276,74 @@ ALIAS_MAP: dict[str, list[str]] = {
     "random crash": ["sym_app_crash_random"],
     "crash": ["sym_app_crash_random"],
     "access violation": ["sym_app_crash_random"],
+    # Thermal throttling
+    "thermal throttling": ["sym_thermal_throttle"],
+    "thermal throttle": ["sym_thermal_throttle"],
+    "throttling": ["sym_thermal_throttle"],
+    "cpu thermal throttling": ["sym_thermal_throttle"],
+    "gpu thermal throttling": ["sym_thermal_throttle"],
+    # GPU artifact
+    "gpu artifact": ["sym_gpu_artifact"],
+    "gpu artifacts": ["sym_gpu_artifact"],
+    "artifact layar": ["sym_gpu_artifact"],
+    "garis layar": ["sym_gpu_artifact"],
+    "warna aneh layar": ["sym_gpu_artifact"],
+    "layar berpecahan": ["sym_gpu_artifact"],
+    # Driver update failed
+    "update driver gagal": ["sym_driver_update_failed"],
+    "driver update failed": ["sym_driver_update_failed"],
+    "driver rollback": ["sym_driver_update_failed"],
+    "rollback driver": ["sym_driver_update_failed"],
+    # Device disabled
+    "device disabled": ["sym_device_disabled"],
+    "perangkat disabled": ["sym_device_disabled"],
+    "error code 10": ["sym_device_disabled"],
+    "error code 28": ["sym_device_disabled"],
+    "code 10": ["sym_device_disabled"],
+    "code 28": ["sym_device_disabled"],
+    # BSOD SYSTEM_SERVICE_EXCEPTION
+    "system service exception": ["sym_bsod_system_service"],
+    "bsod system service": ["sym_bsod_system_service"],
+    # OS update failed
+    "update windows gagal": ["sym_os_update_failed"],
+    "windows update gagal": ["sym_os_update_failed"],
+    "windows update failed": ["sym_os_update_failed"],
+    "loop restore": ["sym_os_update_failed"],
+    "windows restore loop": ["sym_os_update_failed"],
+    # Disk clicking sound
+    "harddisk klik": ["sym_disk_clicking_sound"],
+    "hdd klik": ["sym_disk_clicking_sound"],
+    "disk clicking": ["sym_disk_clicking_sound"],
+    "clicking sound": ["sym_disk_clicking_sound"],
+    "suara klik hardisk": ["sym_disk_clicking_sound"],
+    "hardisk berbunyi klik": ["sym_disk_clicking_sound"],
+    "harddisk berbunyi klik": ["sym_disk_clicking_sound"],
+    # SMART warning
+    "smart warning": ["sym_smart_warning"],
+    "s.m.a.r.t warning": ["sym_smart_warning"],
+    "reallocated sector": ["sym_smart_warning"],
+    "sektor dialokasi ulang": ["sym_smart_warning"],
+    "smart peringatan": ["sym_smart_warning"],
+    # File corrupt
+    "file corrupt": ["sym_file_corrupt"],
+    "file rusak": ["sym_file_corrupt"],
+    "file tidak bisa dibuka": ["sym_file_corrupt"],
+    "read error": ["sym_file_corrupt"],
+    "file corrupted": ["sym_file_corrupt"],
+    # RAM detected less
+    "ram terdeteksi lebih kecil": ["sym_ram_detected_less"],
+    "kapasitas ram lebih kecil": ["sym_ram_detected_less"],
+    "ram detected less": ["sym_ram_detected_less"],
+    "ram kurang terdeteksi": ["sym_ram_detected_less"],
+    # BSOD PAGE_FAULT_IN_NONPAGED_AREA
+    "page fault": ["sym_bsod_page_fault"],
+    "page fault nonpaged area": ["sym_bsod_page_fault"],
+    "bsod page fault": ["sym_bsod_page_fault"],
+    # MemTest error
+    "memtest error": ["sym_memtest_error"],
+    "memtest86 error": ["sym_memtest_error"],
+    "error bit memtest": ["sym_memtest_error"],
+    "memtest ram": ["sym_memtest_error"],
 }
 
 # Kata umum yang tidak dianggap sebagai istilah tak dikenal.
